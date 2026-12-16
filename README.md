@@ -1,67 +1,85 @@
-# India Rainfall Record Analysis
+# Record-Breaking and Record-Shattering Statistics of Daily Rainfall over India (1901–2024)
 
-## Project overview
+## Project Overview
 
-This project investigates record-breaking daily rainfall over India using IMD gridded rainfall data and CMIP6 climate-model data.
+This M.Sc. dissertation investigates record-breaking and record-shattering
+statistics of daily rainfall over India using the IMD 0.25-degree gridded
+rainfall dataset for 1901–2024.
 
-The observational analysis evaluates:
-- Annual maximum one-day rainfall (RX1)
-- Annual maximum three-day rainfall (RX3)
-- Monsoon RX1
+A model-based comparison using CMIP6 precipitation data from GFDL-ESM4
+is included as Stage D.
 
-The CMIP6 extension examines GFDL-ESM4 historical, hist-nat and piControl simulations.
+## Project Stages
 
-## Start here
+- Stage A: Data preparation and quality control.
+- Stage B: National statistical and record analysis.
+- Stage C: Regional and spatial robustness analysis.
+- Stage D: CMIP6 model-based comparison and reproducibility archive.
 
-- [Final Results and Status](imd_data/analysis/05_Final_Results/Final_Results_and_Status.md)
-- [Project Handbook](Handbook_Record_Breaking_Rainfall_India.docx)
-- [Project Context](PROJECT_CONTEXT.md)
+## Data
 
-Analysis outputs are organized under `imd_data/analysis`.
-The output inventory is available under `08_Documentation_Logs`.
+### Observational data
+IMD daily gridded rainfall data, 1901–2024, at 0.25-degree resolution.
 
-## Observational findings
+### CMIP6 data
+- Model: GFDL-ESM4
+- Realization: r1i1p1f1
+- Variable: Daily precipitation (pr)
+- Experiments: historical, hist-nat and piControl
 
-Across 4,528 valid India grid cells, recent-period upper rainfall records (1991–2024) occur more frequently than expected under a stationary climate for RX1, RX3 and monsoon RX1.
+Raw observational and CMIP6 NetCDF data are not included in this repository.
+Users must obtain data from the respective providers and follow their data
+use and redistribution conditions.
 
-The analyses include national permutation tests, regional analysis, spatial robustness, record-margin tests, lower-record analysis and roughness-stability sensitivity analysis.
+## Code and Documentation
 
-These are observational findings and do not independently establish human-caused climate-change attribution.
+Main analysis directory:
+`imd_data/analysis/`
 
-## Stage D — Preliminary CMIP6 results
+Code archive:
+`imd_data/analysis/07_Project_Code/`
 
-Preliminary GFDL-ESM4 RX1day analysis was completed using the available local data.
+Stage D analysis script:
+`imd_data/analysis/04_Stage_D_CMIP6/02_Model_Results/s15_cmip6_compat.py`
 
-| Experiment | Period | Record ratio |
-|---|---|---:|
-| Historical | 1981–2014 | 1.534 |
-| Hist-nat | 1981–2014 | 1.249 |
-| piControl | Two available segments | 0.516 mean |
+Environment records:
+- `imd_data/analysis/08_Documentation_Logs/environment_summary.txt`
+- `imd_data/analysis/08_Documentation_Logs/Stage_D_Environment.txt`
 
-The available piControl dataset contains 140 continuous years and supports only two overlapping 124-year segments.
+Stage D package list:
+`imd_data/analysis/requirements-stage-d.txt`
 
-This is insufficient to establish a reliable 95% natural-variability range. Multi-model analysis and formal attribution remain incomplete.
+The code archive contains original notebook backups and reference scripts.
+The complete sequential reproduction workflow has not yet been independently
+verified. Consult the relevant scripts and documentation before execution.
 
-See `04_Stage_D_CMIP6/02_Model_Results/CMIP6_Run_Status.md` for details.
+## Stage D S15 Results
 
-## Reproduction and code
+GFDL-ESM4 RX1day record ratios for 1981–2014:
 
-The original code archive is `R2_records_code.zip`. Its extracted reference scripts and analysis notebooks are retained under `imd_data/analysis/07_Project_Code`.
+| Experiment | Record ratio |
+|---|---:|
+| Historical (all forcings) | 1.534 |
+| Hist-nat (natural only) | 1.249 |
+| piControl (two available segments) | 0.515756 |
 
-The project does not yet have a verified end-to-end execution script or a locked Python environment. Refer to the handbook and documented stage outputs when reproducing the analysis.
+The piControl result is descriptive only. It is based on two overlapping
+124-year segments and should not be interpreted as a robust natural-variability
+range or as formal attribution evidence.
 
-## Data and repository notes
+Only one model and realization were analysed. Formal attribution conclusions
+are therefore not supported.
 
-Raw rainfall datasets and large scientific/GIS files are excluded from Git using `.gitignore`.
+## Reproducibility Notes
 
-Do not upload restricted IMD raw data. Check data-use permissions before sharing derived datasets.
+- Preserve the random seeds used in the analysis scripts.
+- Record Python and package versions.
+- Do not upload raw IMD or CMIP6 data without permission.
+- The analysis outputs and scripts should be checked against the documented
+  methods before independent reproduction.
 
-## Remaining work
+## Repository Status
 
-1. Complete the CMIP6 analysis with sufficient continuous piControl data and additional models, if available.
-2. Review the observational manuscript and comprehensive project report with the supervisor.
-3. Complete DOCX visual and page-layout quality checks.
-4. Prepare a reproducible environment and documented execution workflow.
-5. Prepare the GitHub repository and Zenodo archive with appropriate data-source and licensing information.
-
-See `imd_data/analysis/05_Final_Results/Final_Results_and_Status.md` for the detailed project status.
+This repository contains analysis code, archived notebooks, documentation
+and derived results. A complete clean-environment reproduction test and
+public release have not yet been confirmed.

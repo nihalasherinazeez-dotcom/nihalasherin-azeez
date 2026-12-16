@@ -1,0 +1,4 @@
+Experiment,Period,Record_Ratio,Interpretation
+Historical (All Forcings),1981–2014,1.534,Historical climate response
+Hist-nat (Natural Only),1981–2014,1.249,Natural-forcing response
+PI-control,124-year segments,0.5157560020784401,Descriptive only; only 2 overlapping segments
