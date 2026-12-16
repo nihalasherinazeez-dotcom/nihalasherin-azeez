@@ -1,0 +1,40 @@
+S13 – SPATIAL BLOCK CONSTRUCTION REPORT
+============================================================
+
+Study period: 1901–2024
+Grid resolution: 0.25 degrees
+Target block size: 1 degree
+Block assignment: floor(latitude), floor(longitude)
+Minimum valid cells per block: 8
+
+Total valid India cells: 4528
+Total spatial blocks: 341
+Eligible spatial blocks: 286
+Excluded spatial blocks: 55
+Cells in eligible blocks: 4343
+Cells in excluded blocks: 185
+
+ELIGIBLE BLOCK SIZE SUMMARY
+----------------------------------------
+count    286.000000
+mean      15.185315
+std        1.849778
+min        8.000000
+25%       16.000000
+50%       16.000000
+75%       16.000000
+max       16.000000
+
+ELIGIBLE CELLS BY REGION
+----------------------------------------
+region  eligible_grid_cells
+    CI                 1483
+    NE                  649
+    NW                 1403
+    SP                  808
+
+VALIDATION
+----------------------------------------
+All 4,528 cells assigned to one block: PASS
+Eligible block minimum size >= 8: PASS
+Rainfall and regional masks match: PASS

@@ -1,0 +1,24 @@
+STEP 13B: FDR CORRECTION FOR RX1 LOWER RECORDS
+===========================================================================
+
+Variable: RX1
+Baselines: 1901 and 1951
+Recent period: 1991-2024
+Valid India cells: 4528
+Permutations: 2000
+Correction: Benjamini-Hochberg FDR
+Testing family: Two upper-tail baseline tests
+Significance threshold: 0.05
+
+The upper-tail test evaluates whether the observed recent lower-record count is greater than expected under the permutation null.
+
+The lower-tail p-values are retained for reference but are not included in this FDR family.
+
+Testing-family definition is provisional pending confirmation against the approved methodology.
+
+variable  baseline_start  baseline_end  recent_start  recent_end  valid_cells  number_of_baseline_years  recent_lower_record_events  observed_weighted_lower_record_count  expected_weighted_lower_record_count  observed_expected_lower_record_ratio  permutations  random_seed  null_mean_ratio  null_standard_deviation  null_2_5th_percentile  null_97_5th_percentile  null_95th_percentile  upper_tail_exceedances  lower_tail_exceedances  Lower_P_Upper  Lower_P_Lower  upper_tail_FDR_adjusted_p_value  upper_tail_significant_at_0_05 upper_tail_significance_level
+     rx1            1901          2024          1991        2024         4528                       124                        2251                              0.495461                              0.318953                              1.553397          2000            3         0.996302                 0.132753               0.752374                1.264005              1.217608                       0                    2000       0.000500       1.000000                         0.001000                            True                           ***
+     rx1            1951          2024          1991        2024         4528                        74                        3382                              0.742403                              0.609479                              1.218094          2000            3         0.999496                 0.094062               0.823068                1.193209              1.153888                      34                    1966       0.017491       0.983008                         0.017491                            True                             *
+
+Significant tests: 2
+Total tests: 2

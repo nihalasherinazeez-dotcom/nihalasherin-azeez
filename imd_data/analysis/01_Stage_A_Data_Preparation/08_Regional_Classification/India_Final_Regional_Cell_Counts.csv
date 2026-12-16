@@ -1,0 +1,5 @@
+region,region_code,grid_cells,percentage_of_india_cells,previous_step_7A_count,count_matches_step_7A
+CI,1,1522,33.613074204947,1522,True
+NE,2,689,15.21643109540636,689,True
+NW,3,1468,32.420494699646646,1468,True
+SP,4,849,18.75,849,True

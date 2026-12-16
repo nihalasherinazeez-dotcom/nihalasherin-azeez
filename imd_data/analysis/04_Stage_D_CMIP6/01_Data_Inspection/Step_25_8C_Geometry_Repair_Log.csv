@@ -1,0 +1,4 @@
+shapefile,feature_count,invalid_before_repair,invalid_after_repair,empty_after_repair,combined_boundary_valid
+Admin2,36,0,0,0,True
+STATE_BOUNDARY,40,1,0,0,True
+DISTRICT_BOUNDARY,742,8,0,0,True

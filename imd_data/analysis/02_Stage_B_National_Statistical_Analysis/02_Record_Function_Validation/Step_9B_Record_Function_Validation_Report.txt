@@ -1,0 +1,19 @@
+STEP 9B: RECORD FUNCTION VALIDATION
+============================================================
+
+Record definition: Current value must be strictly greater than every previous value.
+First observation is treated as the initial record.
+Tied values are not new records.
+
+                test_name                               input_values     expected_flags     observed_flags  expected_record_count  observed_record_count  passed
+Increasing and decreasing [100.0, 120.0, 110.0, 150.0, 130.0, 160.0] [1, 1, 0, 1, 0, 1] [1, 1, 0, 1, 0, 1]                      4                      4    True
+      Strictly increasing             [10.0, 20.0, 30.0, 40.0, 50.0]    [1, 1, 1, 1, 1]    [1, 1, 1, 1, 1]                      5                      5    True
+      Strictly decreasing             [50.0, 40.0, 30.0, 20.0, 10.0]    [1, 0, 0, 0, 0]    [1, 0, 0, 0, 0]                      1                      1    True
+        Constant sequence             [20.0, 20.0, 20.0, 20.0, 20.0]    [1, 0, 0, 0, 0]    [1, 0, 0, 0, 0]                      1                      1    True
+         Repeated maximum       [10.0, 20.0, 20.0, 15.0, 25.0, 25.0] [1, 1, 0, 0, 1, 0] [1, 1, 0, 0, 1, 0]                      3                      3    True
+     Alternating sequence         [10.0, 5.0, 15.0, 8.0, 20.0, 12.0] [1, 0, 1, 0, 1, 0] [1, 0, 1, 0, 1, 0]                      3                      3    True
+       Single observation                                    [100.0]                [1]                [1]                      1                      1    True
+
+Tie validation: True
+Multiple-cell validation: True
+All tests passed: True

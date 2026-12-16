@@ -1,0 +1,22 @@
+STEP 2 — ANNUAL DATA STRUCTURAL QA/QC
+=====================================
+
+Annual files found: 124
+Missing years: []
+Year sequence passed: True
+Combined years: 124
+Latitude count: 129
+Longitude count: 135
+
+VARIABLE QA/QC RESULTS
+variable data_type  total_values  missing_values  infinite_values  negative_values  zero_values  minimum      maximum            qa_status
+     rx1   float32       2159460         1543924                0                0         4245      0.0   979.144775 INITIAL CHECK PASSED
+     rx3   float32       2159460         1543924                0                0         4245      0.0  2514.754150 INITIAL CHECK PASSED
+jjas_rx1   float32       2159460         1543924                0                0         4383      0.0   979.144775 INITIAL CHECK PASSED
+jjas_tot   float32       2159460         1543924                0                0         4383      0.0 16261.017578 INITIAL CHECK PASSED
+ ann_tot   float32       2159460         1543924                0                0         4245      0.0 20754.373047 INITIAL CHECK PASSED
+ wetdays   float32       2159460         1543924                0                0         4493      0.0   252.000000 INITIAL CHECK PASSED
+ doy_rx1   float32       2159460         1543924                0                0            0      1.0   366.000000 INITIAL CHECK PASSED
+
+Combined dataset saved at:
+D:\Summer Project\Nihala Sherin K\imd_data\analysis\01_Stage_A_Data_Preparation\02_QA_QC\India_Annual_Rainfall_Rebuilt_1901_2024.nc

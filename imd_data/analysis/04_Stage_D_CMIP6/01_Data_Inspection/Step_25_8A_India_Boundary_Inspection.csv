@@ -1,0 +1,2 @@
+shapefile,feature_count,original_crs,analysis_crs,geometry_types,null_geometries,valid_geometries,invalid_geometries,empty_geometries,india_min_longitude,india_max_longitude,india_min_latitude,india_max_latitude,boundary_union_created
+D:\Summer Project\Nihala Sherin K\imd_data\data\annual\shapes\States\Admin2.shp,36,EPSG:4326,EPSG:4326,"Polygon, MultiPolygon",0,36,0,0,68.09347709896305,97.41149826167937,6.75436793493344,37.07761064660468,True

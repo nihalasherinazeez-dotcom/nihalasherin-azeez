@@ -1,0 +1,18 @@
+STEP 8D: ORIGINAL ROUGHNESS METHOD VERIFICATION
+=================================================================
+
+India mask cells: 4528
+Years: 1901 to 2024
+
+Validity patterns match: True
+Common valid values: 555024
+Maximum absolute numerical difference: 2.0349558749188645e-07
+Mean absolute numerical difference: 8.632223272804847e-09
+
+Missing-cell direction check:
+missing_reason
+No valid western or southern neighbour    52
+
+This is an independent verification of the
+original west/south neighbour calculation.
+No original dataset has been modified.

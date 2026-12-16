@@ -1,0 +1,8 @@
+variable,same_missing_pattern_as_rx1
+rx1,True
+rx3,True
+jjas_rx1,True
+jjas_tot,True
+ann_tot,True
+wetdays,True
+doy_rx1,True

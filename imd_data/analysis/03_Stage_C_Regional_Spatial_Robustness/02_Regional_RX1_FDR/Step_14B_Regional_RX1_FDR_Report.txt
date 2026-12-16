@@ -1,0 +1,31 @@
+STEP 14B: REGIONAL RX1 FDR CORRECTION
+===========================================================================
+
+Variable: RX1
+Study period: 1901-2024
+Recent period: 1991-2024
+Baselines: 1901 and 1951
+Regions: CI, NE, NW, SP
+Permutation tests: 2000 per baseline
+FDR method: Benjamini-Hochberg
+FDR alpha: 0.10
+
+Testing family: Four regional tests corrected separately within each baseline.
+
+REGIONAL FDR RESULTS
+variable  baseline_start  baseline_end  recent_start  recent_end region  valid_cells  regional_weight_sum  recent_record_events  observed_weighted_record_count  expected_weighted_record_count  observed_expected_ratio  permutations  random_seed  null_mean_ratio  null_standard_deviation  null_2_5th_percentile  null_97_5th_percentile  null_95th_percentile  upper_tail_exceedances  permutation_p_value  fdr_adjusted_p_value  fdr_significant  fdr_alpha         fdr_method                       fdr_testing_family
+     rx1            1901          2024          1991        2024     CI         1522             0.342201                   840                        0.189165                        0.109146                 1.733136          2000            4         0.997486                 0.160090               0.714796                1.339870              1.278306                       0             0.000500              0.001000             True        0.1 Benjamini-Hochberg Four regional tests within each baseline
+     rx1            1901          2024          1991        2024     NE          689             0.150562                   285                        0.062358                        0.048022                 1.298518          2000            4         0.998264                 0.201024               0.641266                1.427375              1.343076                     152             0.076462              0.076462             True        0.1 Benjamini-Hochberg Four regional tests within each baseline
+     rx1            1901          2024          1991        2024     NW         1468             0.308731                   764                        0.157671                        0.098471                 1.601192          2000            4         0.998481                 0.206901               0.656691                1.453802              1.370288                      12             0.006497              0.008662             True        0.1 Benjamini-Hochberg Four regional tests within each baseline
+     rx1            1901          2024          1991        2024     SP          849             0.198506                   459                        0.107290                        0.063314                 1.694569          2000            4         0.993779                 0.171997               0.678921                1.346816              1.297324                       0             0.000500              0.001000             True        0.1 Benjamini-Hochberg Four regional tests within each baseline
+     rx1            1951          2024          1991        2024     CI         1522             0.342201                  1336                        0.300808                        0.208564                 1.442280          2000            4         1.003897                 0.139411               0.751777                1.288258              1.249949                       1             0.001000              0.002999             True        0.1 Benjamini-Hochberg Four regional tests within each baseline
+     rx1            1951          2024          1991        2024     NE          689             0.150562                   389                        0.085199                        0.091764                 0.928460          2000            4         1.001232                 0.149556               0.722509                1.309536              1.261824                    1348             0.674163              0.674163            False        0.1 Benjamini-Hochberg Four regional tests within each baseline
+     rx1            1951          2024          1991        2024     NW         1468             0.308731                  1072                        0.223416                        0.188165                 1.187341          2000            4         0.997879                 0.140269               0.749018                1.300199              1.245490                     202             0.101449              0.135266            False        0.1 Benjamini-Hochberg Four regional tests within each baseline
+     rx1            1951          2024          1991        2024     SP          849             0.198506                   751                        0.175843                        0.120985                 1.453426          2000            4         1.003488                 0.135404               0.744494                1.274565              1.236170                       2             0.001499              0.002999             True        0.1 Benjamini-Hochberg Four regional tests within each baseline
+
+BASELINE SUMMARY
+ baseline_start  number_of_regional_tests  fdr_alpha  significant_region_count significant_regions non_significant_regions
+           1901                         4        0.1                         4      CI, NE, NW, SP                        
+           1951                         4        0.1                         2              CI, SP                  NE, NW
+
+Interpretation: Adjusted p-values less than or equal to 0.10 are considered significant under the specified FDR procedure.

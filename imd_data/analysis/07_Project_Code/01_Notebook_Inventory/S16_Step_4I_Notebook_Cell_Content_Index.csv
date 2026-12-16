@@ -1,0 +1,1052 @@
+notebook,cell_number,cell_type,execution_count,source_preview
+Untitled6.ipynb,1,code,1.0,"# ============================================================
+# SUMMER PROJECT: INDIA DAILY RAINFALL RECORD ANALYSIS
+# STEP 1: DATA INSPECTION AND VALIDATION
+# ============================================================
+"
+Untitled6.ipynb,2,code,1.0,"import sys
+import os
+import glob
+
+print(""Python version:"", sys.version)"
+Untitled6.ipynb,3,code,1.0,"import sys
+import xarray as xr
+import numpy as np
+
+print(""PYTHON:"", sys.executable)"
+Untitled6.ipynb,4,code,2.0,"import os
+import sys
+import glob
+import numpy as np
+import pandas as pd"
+Untitled6.ipynb,5,code,3.0,"import sys
+import os
+import importlib.util
+
+print(""Python executable:"")"
+Untitled6.ipynb,6,code,,%pip install --force-reinstall --no-cache-dir numpy==1.26.4
+Untitled6.ipynb,7,code,1.0,"import numpy as np
+
+print(""NumPy version:"", np.__version__)
+print(""NumPy imported successfully!"")"
+Untitled6.ipynb,8,code,2.0,"import numpy as np
+import sys
+
+print(""Python:"", sys.executable)
+print(""NumPy module:"", np)"
+Untitled6.ipynb,9,code,3.0,"import os
+import sys
+import importlib.util
+
+numpy_path = os.path.join("
+Untitled6.ipynb,10,code,4.0,"import os
+import sys
+
+numpy_path = r""C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\site-packages\numpy""
+"
+Untitled6.ipynb,11,code,5.0,%pip uninstall -y numpy
+Untitled6.ipynb,12,code,,%pip install --no-cache-dir numpy==1.26.4
+Untitled6.ipynb,13,code,,"import numpy as np
+
+print(""NumPy version:"", np.__version__)
+print(""NumPy location:"", np.__file__)
+print(""NumPy working successfully!"")"
+Untitled6.ipynb,14,code,1.0,"import numpy as np
+
+print(""NumPy version:"", np.__version__)
+print(""NumPy location:"", np.__file__)
+print(""NumPy working successfully!"")"
+Untitled6.ipynb,15,code,2.0,"import os
+import sys
+import glob
+import numpy as np
+import pandas as pd"
+Untitled6.ipynb,16,code,3.0,"data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual""
+
+files = sorted(glob.glob(os.path.join(data_folder, ""*.nc"")))
+
+print(""Total NetCDF files:"", len(files))"
+Untitled6.ipynb,17,code,4.0,"file_path = os.path.join(data_folder, ""1901.nc"")
+
+ds = xr.open_dataset(file_path)
+
+print(ds)"
+Untitled6.ipynb,18,code,5.0,"file_path = os.path.join(data_folder, ""1901.nc"")
+
+ds = xr.open_dataset(file_path)
+
+print(ds)"
+Untitled6.ipynb,19,code,6.0,"import os
+import glob
+import xarray as xr
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual"""
+Untitled6.ipynb,20,code,7.0,"import os
+import glob
+import xarray as xr
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual"""
+Untitled6.ipynb,21,code,8.0,"import os
+import xarray as xr
+import numpy as np
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual"""
+Untitled6.ipynb,22,code,9.0,"import os
+import xarray as xr
+import numpy as np
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual"""
+Untitled6.ipynb,23,code,10.0,"for variable in [""rx1"", ""rx3"", ""jjas_rx1""]:
+
+    count = record_ds[variable + ""_record""].sum(dim=""year"")
+
+    print(""\n"", variable)"
+Untitled6.ipynb,24,code,11.0,"import numpy as np
+import xarray as xr
+import os
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual"""
+Untitled6.ipynb,25,code,12.0,"import numpy as np
+import pandas as pd
+import xarray as xr
+import os
+"
+Untitled6.ipynb,26,code,,
+Untitled9.ipynb,1,code,1.0,"# Calculate area weights from latitude
+
+latitudes = ds[""lat""].values
+longitudes = ds[""lon""].values
+"
+Untitled9.ipynb,2,code,1.0,"# Calculate area weights from latitude
+
+latitudes = ds[""lat""].values
+longitudes = ds[""lon""].values
+"
+Untitled9.ipynb,3,code,2.0,"# ==========================================
+# STEP 1: LOAD THE COMBINED RAINFALL DATASET
+# ==========================================
+
+import os"
+Untitled9.ipynb,4,code,3.0,"import pandas as pd
+import os
+
+output_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual\Stage_B_Results""
+"
+Untitled9.ipynb,5,code,4.0,"import os
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual""
+
+output_folder = os.path.join(data_folder, ""Stage_B_Results"")"
+Untitled9.ipynb,6,code,5.0,"import os
+import pandas as pd
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual""
+"
+Untitled9.ipynb,7,code,6.0,"# ============================================================
+# RECOVER AND RUN S7-S8 NATIONAL PERMUTATION TEST
+# ============================================================
+
+import os"
+Untitled9.ipynb,8,code,7.0,"import os
+import pandas as pd
+
+results_file = (
+    r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual"""
+Untitled9.ipynb,9,code,,
+Untitled10.ipynb,1,code,1.0,"import os
+import pandas as pd
+
+results_file = (
+    r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual"""
+Untitled10.ipynb,2,code,2.0,D:\Summer Project\Nihala Sherin K\imd_data\data\annual\India_Rainfall_1901_2024.nc
+Untitled10.ipynb,3,code,3.0,D:\Summer Project\Nihala Sherin K\imd_data\data\annual\India_Rainfall_1901_2024.nc
+Untitled10.ipynb,4,code,4.0,"import os
+import xarray as xr
+
+# Your NetCDF file location
+input_file = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual\India_Rainfall_1901_2024.nc"""
+Untitled10.ipynb,5,code,5.0,"# ============================================================
+# S9: FOSTER-STUART TEST FOR RX1
+# Project: Record-breaking rainfall over India, 1901-2024
+# Environment: records (Jupyter Notebook)
+# Permutations: 2000"
+Untitled10.ipynb,6,code,6.0,"# ============================================================
+# S10: RECORD MARGIN ANALYSIS - RX1
+# Period of recent records: 1991-2024
+# Baselines: 1901 and 1951
+# Permutations: 2000"
+Untitled10.ipynb,7,code,7.0,"# ============================================================
+# S11: LOWER RECORD ANALYSIS - RX1
+# Project: Record-breaking rainfall over India, 1901-2024
+# Recent period: 1991-2024
+# Baselines: 1901 and 1951"
+Untitled10.ipynb,8,code,,
+Untitled11.ipynb,1,code,1.0,"import os
+import importlib.util
+
+data_folder = (
+    r""D:\Summer Project\Nihala Sherin K"""
+Untitled11.ipynb,2,code,2.0,%pip install geopandas regionmask
+Untitled11.ipynb,3,code,3.0,%pip install --force-reinstall --no-deps numpy==1.26.4 pandas==2.0.2 xarray==2023.6.0
+Untitled11.ipynb,4,code,1.0,"import sys
+import numpy as np
+import pandas as pd
+import xarray as xr
+import scipy"
+Untitled11.ipynb,5,code,2.0,"import xarray as xr
+import os
+
+data_folder = (
+    r""D:\Summer Project\Nihala Sherin K"""
+Untitled11.ipynb,6,code,3.0,"import geopandas as gpd
+import regionmask
+import numpy as np
+import xarray as xr
+"
+Untitled11.ipynb,7,code,4.0,"import os
+
+data_folder = (
+    r""D:\Summer Project\Nihala Sherin K""
+    r""\imd_data\data\annual"""
+Untitled11.ipynb,8,code,5.0,"import os
+import urllib.request
+
+base_url = (
+    ""https://raw.githubusercontent.com/"""
+Untitled11.ipynb,9,code,6.0,"import os
+import geopandas as gpd
+
+shapefile = os.path.join(
+    shape_folder,"
+Untitled11.ipynb,10,code,7.0,"print(""Checking state-name column..."")
+
+if ""ST_NM"" in states.columns:
+
+    print(""ST_NM column found."")"
+Untitled11.ipynb,11,code,8.0,"# S5 - Step 11: State-to-region classification
+
+REGION_OF_STATE = {
+
+    # Northwest India"
+Untitled11.ipynb,12,code,9.0,"# S5 - Step 12: Dissolve states into four regions
+
+# Check coordinate reference system
+print(""Original CRS:"", states.crs)
+"
+Untitled11.ipynb,13,code,10.0,"# S5 - Step 13: Load rainfall data and create valid-cell mask
+
+import xarray as xr
+import numpy as np
+import os"
+Untitled11.ipynb,14,code,11.0,"# S5 - Step 14: Rasterise regional polygons
+
+import regionmask
+import xarray as xr
+import numpy as np"
+Untitled11.ipynb,15,code,12.0,"# S5 - Step 14: Rasterise regional polygons onto IMD grid
+# Corrected version using the Shapely method
+
+import regionmask
+import xarray as xr"
+Untitled11.ipynb,16,code,13.0,"from scipy.spatial import cKDTree
+import numpy as np
+
+# Convert region labels and valid-cell mask into 1D arrays
+L = lab.stack(cell=(""lat"", ""lon""))"
+Untitled11.ipynb,17,code,14.0,"region_counts = {}
+
+for name in [""CI"", ""NE"", ""NW"", ""SP""]:
+
+    count = int((lab == name).sum().values)"
+Untitled11.ipynb,18,code,15.0,"import os
+import xarray as xr
+
+# Give the DataArray a proper variable name
+lab.name = ""region_labels"""
+Untitled11.ipynb,19,code,16.0,"check = xr.open_dataset(region_file)
+
+print(check)
+
+print(""\nVariables:"")"
+Untitled11.ipynb,20,code,1.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled11.ipynb,21,code,2.0,"import numpy as np
+
+# Function to identify upper rainfall records
+def record_flags(M):
+"
+Untitled11.ipynb,22,code,3.0,"# ============================================================
+# STAGE C - S12: REGIONAL RECORD-RATIO ANALYSIS
+# Variable: RX1 (Maximum 1-day rainfall)
+# Recent period: 1991-2024
+# Baselines: 1901 and 1951"
+Untitled11.ipynb,23,code,4.0,"# ============================================================
+# S13: SPATIAL MAPS OF RX1 RECORD RATIOS
+# 1-degree blocks + 2000 whole-year permutations
+# Benjamini-Hochberg FDR correction, alpha = 0.10
+# Baselines: 1901 and 1951"
+Untitled11.ipynb,24,code,5.0,"# ============================================================
+# S14: SENSITIVITY ANALYSIS
+# A. Burn-in sensitivity: 10, 20, 30 years
+# B. Three-year block permutation
+# Variable: RX1"
+Untitled11.ipynb,25,code,6.0,"import os
+import numpy as np
+import xarray as xr
+
+# --------------------------------------------------"
+Untitled11.ipynb,26,code,7.0,"import xarray as xr
+import os
+import numpy as np
+
+roughness_path = os.path.join("
+Untitled11.ipynb,27,code,8.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled11.ipynb,28,code,9.0,"# STEP 25.1: CHECK REQUIRED PACKAGES
+
+import sys
+import numpy as np
+import pandas as pd"
+Untitled11.ipynb,29,code,10.0,"# STEP 25.2: ACCESS THE PUBLIC CMIP6 CATALOGUE
+
+import pandas as pd
+
+catalogue_url = ("
+Untitled11.ipynb,30,code,11.0,"# STEP 25.3: CHECK GFDL-ESM4 EXPERIMENTS
+
+source_name = ""GFDL-ESM4""
+
+required_experiments = ["
+Untitled11.ipynb,31,code,12.0,"# STEP 25.4: CHECK INDIA SHAPEFILE
+
+import os
+import geopandas as gpd
+"
+Untitled11.ipynb,32,code,13.0,"# STEP 25.5: SAVE CMIP6 AVAILABILITY REPORT
+
+import os
+import pandas as pd
+"
+Untitled11.ipynb,33,code,14.0,"import pandas as pd
+import xarray as xr
+import numpy as np
+import os
+import importlib.util"
+Untitled11.ipynb,34,code,15.0,"import os
+import glob
+import shutil
+import pandas as pd
+from datetime import datetime"
+Untitled11.ipynb,35,code,16.0,"import os
+import pandas as pd
+import xarray as xr
+import numpy as np
+"
+Untitled11.ipynb,36,code,17.0,"import os
+import pandas as pd
+
+inspection_file = os.path.join(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"","
+Untitled11.ipynb,37,code,18.0,"import os
+import glob
+import numpy as np
+import pandas as pd
+import xarray as xr"
+Untitled11.ipynb,38,code,19.0,"import os
+import pandas as pd
+
+# ==========================================================
+# STEP 3 — EXAMINE QA/QC RESULTS"
+Untitled11.ipynb,39,code,20.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled11.ipynb,40,code,21.0,"import os
+import pandas as pd
+
+output_folder = (
+    r""D:\Summer Project\Nihala Sherin K"""
+Untitled11.ipynb,41,code,22.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import geopandas as gpd"
+Untitled11.ipynb,42,code,23.0,"import os
+import geopandas as gpd
+import pandas as pd
+from shapely.validation import explain_validity
+"
+Untitled11.ipynb,43,code,24.0,D:\Summer Project\Nihala Sherin K\imd_data\analysis\01_Stage_A_Data_Preparation\04_Valid_Grid_Mask\India_State_Boundary_Repaired.gpkg
+Untitled11.ipynb,44,code,25.0,"import os
+import geopandas as gpd
+import shapely
+import pandas as pd
+from shapely.validation import explain_validity"
+Untitled11.ipynb,45,code,26.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import geopandas as gpd"
+Untitled11.ipynb,46,code,,
+Untitled11.ipynb,47,code,27.0,INDIA GRID MASK RESULTS
+Untitled11.ipynb,48,code,28.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import matplotlib.pyplot as plt"
+Untitled11.ipynb,49,code,29.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import matplotlib.pyplot as plt"
+Untitled11.ipynb,50,code,30.0,"import pandas as pd
+import os
+
+file_path = (
+    r""D:\Summer Project\Nihala Sherin K"""
+Untitled11.ipynb,51,code,31.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import rasterio"
+Untitled11.ipynb,52,code,32.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import rasterio"
+Untitled11.ipynb,53,code,33.0,"import os
+import numpy as np
+import rasterio
+import pandas as pd
+"
+Untitled11.ipynb,54,code,,
+Untitled13.ipynb,1,code,1.0,"from pathlib import Path
+
+# Main project directory
+BASE = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled13.ipynb,2,code,2.0,"import xarray as xr
+import numpy as np
+
+# Open the two NetCDF files
+rain_ds = xr.open_dataset(rainfall_file)"
+Untitled13.ipynb,3,raw,,"import sys
+import os
+
+print(""CURRENT PYTHON ENVIRONMENT"")
+print(""="" * 50)"
+Untitled13.ipynb,4,code,1.0,"import sys
+import os
+
+print(""PYTHON ENVIRONMENT CHECK"")
+print(""="" * 50)"
+Untitled13.ipynb,5,code,2.0,"import numpy as np
+import pandas as pd
+import xarray as xr
+import geopandas as gpd
+"
+Untitled13.ipynb,6,code,3.0,"from pathlib import Path
+import xarray as xr
+import numpy as np
+
+# =========================================="
+Untitled13.ipynb,7,code,4.0,"import numpy as np
+import pandas as pd
+from pathlib import Path
+
+# =========================================="
+Untitled13.ipynb,8,code,5.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,9,code,6.0,"import os
+import xarray as xr
+import numpy as np
+
+# ============================================================"
+Untitled13.ipynb,10,code,7.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import rasterio"
+Untitled13.ipynb,11,code,8.0,"import os
+import numpy as np
+import xarray as xr
+import pandas as pd
+"
+Untitled13.ipynb,12,code,9.0,"import os
+import numpy as np
+import xarray as xr
+
+# ============================================================"
+Untitled13.ipynb,13,code,10.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,14,code,11.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,15,code,12.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,16,code,13.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,17,code,14.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,18,code,15.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,19,code,16.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,20,code,17.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,21,code,18.0,"import os
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,22,code,19.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,23,code,20.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,24,code,21.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,25,code,22.0,"import os
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,26,code,23.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,27,code,24.0,"import os
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,28,code,25.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,29,code,26.0,"import os
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,30,code,27.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,31,code,28.0,"import os
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,32,code,29.0,"import os
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,33,code,30.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,34,code,31.0,"import os
+import numpy as np
+import xarray as xr
+
+PROJECT = r""D:\Summer Project\Nihala Sherin K\imd_data"""
+Untitled13.ipynb,35,code,32.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,36,code,33.0,"import os
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,37,code,34.0,"import os
+import re
+from docx import Document
+
+# ============================================================"
+Untitled13.ipynb,38,code,35.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import geopandas as gpd"
+Untitled13.ipynb,39,code,36.0,"from pathlib import Path
+
+# Main output directory
+BASE = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled13.ipynb,40,code,37.0,"from pathlib import Path
+import xarray as xr
+import numpy as np
+
+# ====================================================="
+Untitled13.ipynb,41,code,38.0,"from pathlib import Path
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,42,code,39.0,"from pathlib import Path
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled13.ipynb,43,code,40.0,"from pathlib import Path
+import numpy as np
+import pandas as pd
+import xarray as xr
+import time"
+Untitled13.ipynb,44,code,41.0,"from pathlib import Path
+import numpy as np
+import pandas as pd
+
+# ============================================================"
+Untitled13.ipynb,45,code,42.0,"from pathlib import Path
+import pandas as pd
+
+folder = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled13.ipynb,46,code,43.0,"from pathlib import Path
+import importlib.util
+import sys
+
+ROOT = Path("
+Untitled13.ipynb,47,code,44.0,"from pathlib import Path
+import importlib.util
+import geopandas as gpd
+import pandas as pd
+import numpy as np"
+Untitled13.ipynb,48,code,45.0,"from pathlib import Path
+import numpy as np
+import pandas as pd
+import geopandas as gpd
+import matplotlib.pyplot as plt"
+Untitled13.ipynb,49,code,46.0,"# ================================================================
+# STAGE C – S13 STEP 6C
+# GENERATE AND VALIDATE SIX PNG MAPS + SIX GEOTIFF MAPS
+#
+# Project: Whole-India Rainfall Record Analysis"
+Untitled13.ipynb,50,code,47.0,"import pandas as pd
+from pathlib import Path
+
+BASE_DIR = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled13.ipynb,51,code,48.0,"# ------------------------------------------------
+# CORRECTED STEP 4: VALIDATE STEP 3 AND STEP 5 RATIOS
+# ------------------------------------------------
+
+print(""\nChecking consistency between Step 3 and Step 5..."")"
+Untitled13.ipynb,52,code,49.0,"# =====================================================================
+# STAGE C – S13 STEP 6C
+# SPATIAL RECORD-RATIO MAP GENERATION AND VALIDATION
+#
+# Project: Whole-India Rainfall Record Analysis"
+Untitled13.ipynb,53,code,,
+Untitled17.ipynb,1,code,1.0,"# ============================================================
+# STEP 25.8D – BOUNDARY DIFFERENCE INSPECTION
+# ============================================================
+
+import geopandas as gpd"
+Untitled17.ipynb,2,code,2.0,"# ============================================================
+# STEP 25.8D – FIND AVAILABLE INDIAN SHAPEFILES
+# ============================================================
+
+from pathlib import Path"
+Untitled17.ipynb,3,code,3.0,"# ============================================================
+# STEP 25.8E – DETAILED DIFFERENCE GEOMETRY INSPECTION
+# PART 1: INSPECT SAVED GEOPACKAGE
+# ============================================================
+"
+Untitled17.ipynb,4,code,4.0,"# ============================================================
+# INSPECT STEP 25.8D DIFFERENCE GEOPACKAGE
+# USING PYOGRIO INSTEAD OF FIONA
+# ============================================================
+"
+Untitled17.ipynb,5,code,8.0,"# ============================================================
+# S15 – CHECK EXISTING CMIP6 DATASET VARIABLES
+# ============================================================
+
+import xarray as xr"
+Untitled17.ipynb,6,code,9.0,"from pathlib import Path
+
+# Main project analysis directory
+BASE_DIR = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,7,code,10.0,"from pathlib import Path
+import pandas as pd
+
+# S13 output directory
+S13_DIR = Path("
+Untitled17.ipynb,8,code,11.0,"from pathlib import Path
+import pandas as pd
+
+S13_DIR = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,9,code,12.0,"from pathlib import Path
+import pandas as pd
+
+# --------------------------------------------------
+# 1. DEFINE THE S13 OUTPUT DIRECTORY"
+Untitled17.ipynb,10,code,13.0,"from pathlib import Path
+
+# Main analysis directory
+analysis_dir = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,11,code,14.0,"from pathlib import Path
+import pandas as pd
+import geopandas as gpd
+
+# --------------------------------------------------"
+Untitled17.ipynb,12,code,15.0,"import geopandas as gpd
+import shapely
+from pathlib import Path
+
+# --------------------------------------------------"
+Untitled17.ipynb,13,code,16.0,"import pandas as pd
+import numpy as np
+from pathlib import Path
+
+# --------------------------------------------------"
+Untitled17.ipynb,14,code,17.0,"from pathlib import Path
+import pandas as pd
+
+s13_dir = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,15,code,18.0,"import geopandas as gpd
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+"
+Untitled17.ipynb,16,code,19.0,"from pathlib import Path
+from PIL import Image
+import pandas as pd
+
+# --------------------------------------------------"
+Untitled17.ipynb,17,code,20.0,"from pathlib import Path
+from PIL import Image
+import pandas as pd
+
+# --------------------------------------------------"
+Untitled17.ipynb,18,code,21.0,"from pathlib import Path
+
+# Main project directory
+analysis_dir = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,19,code,22.0,"import xarray as xr
+from pathlib import Path
+import numpy as np
+
+# ------------------------------------------------------------"
+Untitled17.ipynb,20,code,25.0,"from pathlib import Path
+
+analysis_dir = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis""
+)"
+Untitled17.ipynb,21,code,24.0,"===========================================================================
+S14 STEP 3 – FINDING EXISTING ANALYSIS INPUTS
+===========================================================================
+
+FOLDER: D:\Summer Project\Nihala Sherin K\imd_data\analysis\01_Stage_A_Data_Preparation"
+Untitled17.ipynb,22,code,26.0,"from pathlib import Path
+import xarray as xr
+
+analysis_dir = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,23,code,28.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled17.ipynb,24,code,29.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled17.ipynb,25,code,30.0,"from pathlib import Path
+
+analysis_dir = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis""
+)"
+Untitled17.ipynb,26,code,31.0,"import json
+from pathlib import Path
+
+analysis_dir = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,27,code,32.0,"import os
+import pandas as pd
+
+stage_b = (
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled17.ipynb,28,code,33.0,"import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+"
+Untitled17.ipynb,29,code,34.0,"import numpy as np
+import pandas as pd
+
+# ============================================================
+# S14 STEP 7A.5 – BURN-IN SENSITIVITY ANALYSIS"
+Untitled17.ipynb,30,code,35.0,"# ================================================================
+# S14 STEP 7B – THREE-YEAR BLOCK PERMUTATION SENSITIVITY ANALYSIS
+# ================================================================
+
+import numpy as np"
+Untitled17.ipynb,31,code,36.0,"# ================================================================
+# S14b STEP 1 – ROUGHNESS DATA INSPECTION AND ALIGNMENT CHECK
+# ================================================================
+
+import numpy as np"
+Untitled17.ipynb,32,code,37.0,"# ================================================================
+# S14b STEP 2 – CALCULATING SPATIAL ROUGHNESS CHANGE
+# ================================================================
+
+import numpy as np"
+Untitled17.ipynb,33,code,38.0,"# ================================================================
+# S14b STEP 3 – UPPER AND LOWER RECORD SENSITIVITY ANALYSIS
+# ================================================================
+
+import numpy as np"
+Untitled17.ipynb,34,code,39.0,"# ================================================================
+# S14b STEP 4 – MULTI-INDEX ROUGHNESS-STABILITY ANALYSIS
+# RX1, RX3 AND MONSOON RX1
+# ================================================================
+"
+Untitled17.ipynb,35,code,40.0,"# ================================================================
+# S14b STEP 5 – INSPECT OUTPUT FOLDERS BEFORE SAVING
+# ================================================================
+
+from pathlib import Path"
+Untitled17.ipynb,36,code,41.0,"print(""="" * 75)
+print(""S14b STEP 6A – RESULT STRUCTURE VALIDATION"")
+print(""="" * 75)
+
+# 1. Summary DataFrame"
+Untitled17.ipynb,37,code,42.0,"from pathlib import Path
+import numpy as np
+import pandas as pd
+
+print(""="" * 75)"
+Untitled17.ipynb,38,code,43.0,"from pathlib import Path
+import pandas as pd
+import numpy as np
+
+print(""="" * 75)"
+Untitled17.ipynb,39,code,44.0,"from pathlib import Path
+
+print(""="" * 75)
+print(""S14 STEP 8A – FINAL OUTPUT AND VARIABLE INSPECTION"")
+print(""="" * 75)"
+Untitled17.ipynb,40,code,45.0,"import numpy as np
+import pandas as pd
+
+print(""="" * 75)
+print(""S14 STEP 8B – INSPECTING EXISTING SENSITIVITY RESULTS"")"
+Untitled17.ipynb,41,code,46.0,"print(""="" * 75)
+print(""S14 STEP 8B – REMAINING VARIABLE INSPECTION"")
+print(""="" * 75)
+
+# 1. Burn-in results"
+Untitled17.ipynb,42,code,47.0,"print(""="" * 75)
+print(""S14 STEP 8C – TEMPORAL BLOCK STRUCTURE VALIDATION"")
+print(""="" * 75)
+
+# 1. Inspect the blocks variable"
+Untitled17.ipynb,43,code,48.0,"import numpy as np
+import pandas as pd
+from pathlib import Path
+
+print(""="" * 75)"
+Untitled17.ipynb,44,code,49.0,"from pathlib import Path
+import pandas as pd
+from datetime import datetime
+
+# ============================================================"
+Untitled17.ipynb,45,code,50.0,"from pathlib import Path
+import pandas as pd
+
+# ============================================================
+# FINAL REPORT PREPARATION – STEP 2"
+Untitled17.ipynb,46,code,51.0,"from pathlib import Path
+import pandas as pd
+
+# ============================================================
+# FINAL REPORT PREPARATION – STEP 3"
+Untitled17.ipynb,47,code,,
+Untitled18.ipynb,1,code,1.0,"from pathlib import Path
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# ============================================================"
+Untitled18.ipynb,2,code,1.0,"---------------------------------------------------------------------------
+FileNotFoundError                         Traceback (most recent call last)
+Cell In[1], line 29
+     26 output_folder.mkdir(parents=True, exist_ok=True)
+     28 # Load existing results"
+Untitled18.ipynb,3,code,1.0,"from pathlib import Path
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# ============================================================"
+Untitled18.ipynb,4,code,2.0,"from pathlib import Path
+
+# Main project directory
+project_root = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled18.ipynb,5,code,3.0,"from pathlib import Path
+
+project_root = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis""
+)"
+Untitled18.ipynb,6,code,4.0,"from pathlib import Path
+import pandas as pd
+
+project_root = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled18.ipynb,7,code,5.0,"from pathlib import Path
+
+# Project directory
+ROOT = Path(r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"")
+"
+Untitled18.ipynb,8,code,6.0,"import pandas as pd
+from pathlib import Path
+
+ROOT = Path(r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"")
+"
+Untitled18.ipynb,9,code,7.0,"import xarray as xr
+import pandas as pd
+from pathlib import Path
+
+ROOT = Path(r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"")"
+Untitled18.ipynb,10,code,8.0,"import numpy as np
+import pandas as pd
+import xarray as xr
+import matplotlib.pyplot as plt
+from pathlib import Path"
+Untitled18.ipynb,11,code,9.0,"import pandas as pd
+from pathlib import Path
+
+ROOT = Path(r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"")
+"
+Untitled18.ipynb,12,code,10.0,"from pathlib import Path
+
+ROOT = Path(r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"")
+
+keywords = ["
+Untitled18.ipynb,13,code,11.0,"import pandas as pd
+from pathlib import Path
+
+folder = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled18.ipynb,14,code,12.0,"from pathlib import Path
+
+ROOT = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis""
+)"
+Untitled18.ipynb,15,code,13.0,"import pandas as pd
+from pathlib import Path
+
+ROOT = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled18.ipynb,16,code,14.0,"from pathlib import Path
+
+ROOT = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis""
+)"
+Untitled18.ipynb,17,code,15.0,"from pathlib import Path
+import pandas as pd
+
+file_path = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled18.ipynb,18,code,16.0,"from pathlib import Path
+
+ROOT = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis""
+)"
+Untitled18.ipynb,19,code,17.0,"from pathlib import Path
+import json
+
+ROOT = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis"""
+Untitled18.ipynb,20,code,18.0,"import numpy as np
+
+def record_flags(values):
+    """"""
+    Identify strict record-breaking observations."
+Untitled18.ipynb,21,code,19.0,"import numpy as np
+import pandas as pd
+
+print(""="" * 75)
+print(""S6 STEP 7 – SYNTHETIC DATA VALIDATION"")"
+Untitled18.ipynb,22,code,20.0,"import numpy as np
+
+print(""="" * 75)
+print(""S6 STEP 8 – SPATIAL CORRELATION AND PERMUTATION TEST"")
+print(""="" * 75)"
+Untitled18.ipynb,23,code,21.0,"from pathlib import Path
+import pandas as pd
+import numpy as np
+
+ROOT = Path("
+Untitled18.ipynb,24,code,22.0,"from pathlib import Path
+
+ROOT = Path(
+    r""D:\Summer Project\Nihala Sherin K\imd_data\analysis""
+)"
+Untitled18.ipynb,25,code,23.0,"from pathlib import Path
+import sys
+import subprocess
+import platform
+from datetime import datetime"
+Untitled18.ipynb,26,code,24.0,"from pathlib import Path
+import importlib
+import importlib.metadata as metadata
+import pandas as pd
+"
+Untitled18.ipynb,27,code,,

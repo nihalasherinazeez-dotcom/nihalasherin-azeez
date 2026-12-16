@@ -1,0 +1,22 @@
+STEP 10A: OBSERVED AND EXPECTED RECORD STATISTICS
+======================================================================
+
+Study period: 1901-2024
+Recent period: 1991-2024
+Valid India cells: 4528
+Area weighting: cosine latitude
+Record definition: strict upper records
+Tied values are not new records.
+
+Expected record count is calculated as the sum of 1/n over the recent years, where n is the observation number since the baseline starting year.
+
+variable  baseline_start  baseline_end  recent_start  recent_end  valid_cells  recent_years  observed_weighted_records  expected_weighted_records  observed_minus_expected  observed_expected_ratio
+     rx1            1901          2024          1991        2024         4528            34                   0.516484                   0.318953                 0.197530                 1.619308
+     rx1            1921          2024          1991        2024         4528            34                   0.584648                   0.393570                 0.191078                 1.485500
+     rx1            1951          2024          1991        2024         4528            34                   0.785267                   0.609479                 0.175788                 1.288423
+     rx3            1901          2024          1991        2024         4528            34                   0.483190                   0.318953                 0.164237                 1.514925
+     rx3            1921          2024          1991        2024         4528            34                   0.543052                   0.393570                 0.149483                 1.379812
+     rx3            1951          2024          1991        2024         4528            34                   0.736719                   0.609479                 0.127240                 1.208768
+jjas_rx1            1901          2024          1991        2024         4528            34                   0.535822                   0.318953                 0.216869                 1.679939
+jjas_rx1            1921          2024          1991        2024         4528            34                   0.610962                   0.393570                 0.217392                 1.552359
+jjas_rx1            1951          2024          1991        2024         4528            34                   0.807712                   0.609479                 0.198233                 1.325250

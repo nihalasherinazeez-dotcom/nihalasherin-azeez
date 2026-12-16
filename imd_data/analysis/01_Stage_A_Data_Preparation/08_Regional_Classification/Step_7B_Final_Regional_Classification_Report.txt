@@ -1,0 +1,23 @@
+STEP 7B: FINAL REGIONAL CLASSIFICATION
+======================================================================
+
+Final India analysis cells: 4528
+Regional counts:
+
+region  region_code  grid_cells  percentage_of_india_cells  previous_step_7A_count  count_matches_step_7A
+    CI            1        1522                  33.613074                    1522                   True
+    NE            2         689                  15.216431                     689                   True
+    NW            3        1468                  32.420495                    1468                   True
+    SP            4         849                  18.750000                     849                   True
+
+Total regional cells: 4528
+
+Region code mapping:
+0 = Outside final analysis mask
+1 = CI
+2 = NE
+3 = NW
+4 = SP
+
+
+Saved NetCDF verification: PASSED

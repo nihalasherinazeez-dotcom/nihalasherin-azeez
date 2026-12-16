@@ -1,0 +1,29 @@
+# Raw datasets
+/imd_data/data/
+/Stage_D(data)/
+
+# Original GIS reference data
+/INDIA MAP/
+
+# Large GIS files
+*.gdb/
+*.crf
+*.tif
+*.tiff
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment and temporary files
+.env
+*.log
+.DS_Store
+Thumbs.db
+*.tar
+*.crdownload
+
+# Scientific data files
+*.nc
+*.gpkg

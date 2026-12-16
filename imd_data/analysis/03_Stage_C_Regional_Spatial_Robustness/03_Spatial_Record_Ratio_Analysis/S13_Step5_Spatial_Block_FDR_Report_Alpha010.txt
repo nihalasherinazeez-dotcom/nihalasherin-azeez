@@ -1,0 +1,20 @@
+S13 – STEP 5: SPATIAL BLOCK FDR CORRECTION
+=================================================================
+
+Method: Benjamini-Hochberg FDR
+FDR threshold: alpha = 0.10
+Testing family: Separate family for each baseline
+Tests per family: 286 spatial blocks
+Baselines: 1901 and 1951
+
+ baseline_year  number_of_blocks  raw_significant_p05  fdr_significant_q010  minimum_raw_p  minimum_adjusted_q  maximum_adjusted_q
+          1901               286                   49                     2       0.000500            0.071464                 1.0
+          1951               286                   45                     0       0.001499            0.190571                 1.0
+
+INTERPRETATION
+----------------------------------------
+Blocks with adjusted q-values <= 0.10 are FDR-significant.
+The q-values were retained from the existing permutation results.
+Only the significance decision threshold was updated.
+
+Number of FDR-significant blocks: 2

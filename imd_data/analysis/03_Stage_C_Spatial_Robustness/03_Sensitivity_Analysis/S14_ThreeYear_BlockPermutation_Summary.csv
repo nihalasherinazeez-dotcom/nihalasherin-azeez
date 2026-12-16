@@ -1,0 +1,2 @@
+index,study_start_year,study_end_year,recent_start_year,recent_end_year,total_years,block_size_years,number_of_temporal_blocks,number_of_permutations,observed_ratio,null_mean,null_standard_deviation,null_2_5_percentile,null_97_5_percentile,null_1_percentile,null_99_percentile,exceedances,empirical_p_value,random_seed
+RX1,1901,2024,1991,2024,124,3,42,2000,1.6193080077780515,1.0059265000606,0.14075497286226257,0.7552140890800448,1.2971316406909168,0.693860092237966,1.3585115358006081,0,0.0004997501249375312,3

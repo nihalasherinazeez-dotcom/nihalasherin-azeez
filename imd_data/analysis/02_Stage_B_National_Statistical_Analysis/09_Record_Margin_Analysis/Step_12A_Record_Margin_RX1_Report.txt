@@ -1,0 +1,22 @@
+STEP 12A: NATIONAL RX1 RECORD MARGIN ANALYSIS
+===========================================================================
+
+Variable: RX1
+Study period: 1901-2024
+Baselines: 1901 and 1951
+Recent period: 1991-2024
+Valid India cells: 4528
+Area weighting: normalized cosine latitude
+Permutations: 2000
+Random seed: 2
+
+Margin = (new record - previous maximum) / sigma.
+Sigma = complete baseline-series sample SD (ddof=1).
+Only recent-period upper-record events are included.
+National statistic = area-weighted mean across recent record events.
+Permutation design = complete annual spatial maps shuffled together.
+P-value = (1 + number of null statistics >= observed) / 2001.
+
+variable  baseline_start  baseline_end  recent_start  recent_end  valid_cells  number_of_baseline_years  recent_record_events  permutations  random_seed  observed_weighted_record_margin  null_mean  null_standard_deviation  null_95th_percentile  null_99th_percentile  number_null_ge_observed  permutation_p_value
+     rx1            1901          2024          1991        2024         4528                       124                  2348          2000            2                         1.143481   1.085543                 0.054750              1.175254              1.215899                      294             0.147426
+     rx1            1951          2024          1991        2024         4528                        74                  3548          2000            2                         1.019257   1.044823                 0.033045              1.101594              1.126843                     1542             0.771114

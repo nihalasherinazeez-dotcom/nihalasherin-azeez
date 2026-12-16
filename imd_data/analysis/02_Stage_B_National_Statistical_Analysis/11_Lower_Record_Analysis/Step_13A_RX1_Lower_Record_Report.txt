@@ -1,0 +1,25 @@
+STEP 13A: NATIONAL RX1 LOWER-RECORD ANALYSIS
+===========================================================================
+
+Variable: RX1
+Study period: 1901-2024
+Baselines: 1901 and 1951
+Recent period: 1991-2024
+Valid India cells: 4528
+Area weighting: normalized cosine latitude
+Permutations: 2000
+Random seed: 3
+
+Lower record definition: current value strictly below all previous values at the same grid cell.
+
+Expected recent lower records per cell = sum(1/k) over the chronological positions occupied by 1991-2024.
+
+Permutation design: complete annual spatial maps shuffled together.
+
+P-values use the plus-one correction.
+Lower_P_Upper tests the upper tail of the null ratio.
+Lower_P_Lower tests the lower tail of the null ratio.
+
+variable  baseline_start  baseline_end  recent_start  recent_end  valid_cells  number_of_baseline_years  recent_lower_record_events  observed_weighted_lower_record_count  expected_weighted_lower_record_count  observed_expected_lower_record_ratio  permutations  random_seed  null_mean_ratio  null_standard_deviation  null_2_5th_percentile  null_97_5th_percentile  null_95th_percentile  upper_tail_exceedances  lower_tail_exceedances  Lower_P_Upper  Lower_P_Lower
+     rx1            1901          2024          1991        2024         4528                       124                        2251                              0.495461                              0.318953                              1.553397          2000            3         0.996302                 0.132753               0.752374                1.264005              1.217608                       0                    2000       0.000500       1.000000
+     rx1            1951          2024          1991        2024         4528                        74                        3382                              0.742403                              0.609479                              1.218094          2000            3         0.999496                 0.094062               0.823068                1.193209              1.153888                      34                    1966       0.017491       0.983008

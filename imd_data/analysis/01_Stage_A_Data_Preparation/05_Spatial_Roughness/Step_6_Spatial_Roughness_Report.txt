@@ -1,0 +1,30 @@
+STEP 6 — SPATIAL ROUGHNESS REPORT
+================================
+
+Rainfall index: RX1
+Period: 1901–2024
+Spatial domain: India
+Candidate grid cells: 4528
+
+Formula: abs(Xi-Xj)/((Xi+Xj)/2)
+Neighbour directions: longitude and latitude
+
+Mean annual roughness: 0.249633
+Minimum annual roughness: 0.181490
+Maximum annual roughness: 0.301087
+
+Decadal roughness:
+   period  start_year  end_year  mean_roughness  number_of_years
+1901-1910        1901      1910        0.215822               10
+1911-1920        1911      1920        0.223439               10
+1921-1930        1921      1930        0.224880               10
+1931-1940        1931      1940        0.227827               10
+1941-1950        1941      1950        0.235995               10
+1951-1960        1951      1960        0.253869               10
+1961-1970        1961      1970        0.265655               10
+1971-1980        1971      1980        0.271399               10
+1981-1990        1981      1990        0.273854               10
+1991-2000        1991      2000        0.283537               10
+2001-2010        2001      2010        0.265637               10
+2011-2020        2011      2020        0.247286               10
+2021-2024        2021      2024        0.265621                4

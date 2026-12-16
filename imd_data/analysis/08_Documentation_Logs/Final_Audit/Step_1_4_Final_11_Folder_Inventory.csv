@@ -1,0 +1,12 @@
+Category,Folder,Status,Subfolders,Files,Size_MB
+Project Setup,00_Project_Setup,EXISTS,2,5,21.938
+Stage A,01_Stage_A_Data_Preparation,EXISTS,11,50,112.118
+Stage B National,02_Stage_B_National_Statistical_Analysis,EXISTS,12,40,5.811
+Stage B Record Analysis,02_Stage_B_Record_Analysis,EXISTS,6,0,0.0
+Stage C Regional,03_Stage_C_Regional_Spatial_Robustness,EXISTS,15,435,69.352
+Stage C Spatial,03_Stage_C_Spatial_Robustness,EXISTS,4,8,0.158
+Stage D CMIP6,04_Stage_D_CMIP6,EXISTS,3,19,16.681
+Final Results,05_Final_Results,EXISTS,5,20,21.651
+Figures and Maps,06_Figures_Maps,EXISTS,14,159,5.189
+Project Code,07_Project_Code,EXISTS,3,27,4.369
+Documentation,08_Documentation_Logs,EXISTS,1,7,0.321

@@ -1,0 +1,27 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>RX1 lag-1 autocorrelation</Description>
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.2270459830760956</HistMin>
+        <HistMax>0.6624795794487</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>2|0|1|0|2|0|0|3|4|5|4|1|2|2|1|2|1|6|3|3|6|5|2|4|6|9|10|7|7|7|5|8|12|9|15|15|19|19|15|18|23|19|21|25|25|27|22|21|29|22|31|33|29|26|34|36|41|27|47|45|40|48|39|51|36|49|39|57|50|45|49|52|47|48|67|52|59|54|61|56|53|56|58|57|61|48|63|49|50|52|55|47|53|43|57|51|49|48|50|40|48|43|42|50|44|38|36|56|41|44|29|43|40|43|44|33|31|30|19|33|31|23|26|42|23|26|25|25|26|20|30|26|22|20|18|19|16|9|14|14|16|8|12|10|8|13|12|7|15|10|8|7|8|6|3|12|4|16|8|6|6|5|8|13|2|7|3|6|6|6|6|5|5|8|6|5|4|3|2|3|4|5|2|2|3|11|3|1|4|4|4|4|2|6|3|1|2|5|2|7|3|6|4|3|1|4|2|4|1|1|0|1|1|0|0|0|1|1|1|1|0|0|1|0|0|0|1|0|1|0|1|1|0|0|2|1|1|0|1|0|0|1|1|1|0|0|0|0|0|0|0|1|0|1|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">-0.2270459830761</MDI>
+      <MDI key="STATISTICS_MAXIMUM">0.6624795794487</MDI>
+      <MDI key="STATISTICS_MEAN">0.094153802086374</MDI>
+      <MDI key="STATISTICS_STDDEV">0.12874849518258</MDI>
+      <MDI key="STATISTICS_MEDIAN">0.076439</MDI>
+      <MDI key="STATISTICS_COUNT">4528.000000</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_COVARIANCES">0.01657617501177894</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

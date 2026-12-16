@@ -1,0 +1,3 @@
+experiment,catalogue_path,directory_exists,number_of_entries,available_entries,status
+hist-nat,cmip6/CMIP6/DAMIP/NOAA-GFDL/GFDL-ESM4/hist-nat/r1i1p1f1/day/pr/gr1,True,1,cmip6/CMIP6/DAMIP/NOAA-GFDL/GFDL-ESM4/hist-nat/r1i1p1f1/day/pr/gr1/v20180701,Found
+piControl,cmip6/CMIP6/CMIP/NOAA-GFDL/GFDL-ESM4/piControl/r1i1p1f1/day/pr/gr1,True,1,cmip6/CMIP6/CMIP/NOAA-GFDL/GFDL-ESM4/piControl/r1i1p1f1/day/pr/gr1/v20180701,Found

@@ -1,0 +1,79 @@
+STEP 25.8B – INDIA BOUNDARY COMPARISON
+=================================================================
+
+shapefile: STATE_BOUNDARY
+path: C:\secons_semester\IInd semester\INDIA MAP\STATE_BOUNDARY.shp
+status: READ SUCCESSFULLY
+feature_count: 40
+original_crs: PROJCS["LCC_WGS84",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Lambert_Conformal_Conic_2SP"],PARAMETER["latitude_of_origin",24],PARAMETER["central_meridian",80],PARAMETER["standard_parallel_1",12.472944],PARAMETER["standard_parallel_2",35.172806],PARAMETER["false_easting",4000000],PARAMETER["false_northing",4000000],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+geometry_types: {'MultiPolygon': 20, 'Polygon': 20}
+null_geometries: 0
+empty_geometries: 0
+valid_geometries: 39
+invalid_geometries: 1
+union_is_valid: True
+minimum_longitude: 68.17751186879357
+maximum_longitude: 97.41289651394189
+minimum_latitude: 6.752782631992987
+maximum_latitude: 37.08834177335088
+attribute_columns: STATE, State_LGD, Shape_Leng, Shape_Area, geometry
+
+-----------------------------------------------------------------
+
+shapefile: DISTRICT_BOUNDARY
+path: C:\secons_semester\IInd semester\INDIA MAP\DISTRICT_BOUNDARY.shp
+status: READ SUCCESSFULLY
+feature_count: 742
+original_crs: PROJCS["LCC_WGS84",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Lambert_Conformal_Conic_2SP"],PARAMETER["latitude_of_origin",24],PARAMETER["central_meridian",80],PARAMETER["standard_parallel_1",12.472944],PARAMETER["standard_parallel_2",35.172806],PARAMETER["false_easting",4000000],PARAMETER["false_northing",4000000],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+geometry_types: {'Polygon': 631, 'MultiPolygon': 111}
+null_geometries: 0
+empty_geometries: 0
+valid_geometries: 734
+invalid_geometries: 8
+union_is_valid: True
+minimum_longitude: 68.17751186879357
+maximum_longitude: 97.41289651394189
+minimum_latitude: 6.752782631992987
+maximum_latitude: 37.08834177335088
+attribute_columns: District, STATE, REMARKS, State_LGD, DISTRICT_L, Shape_Leng, Shape_Area, geometry
+
+-----------------------------------------------------------------
+
+shapefile: SUBDISTRICT_BOUNDARY
+path: C:\secons_semester\IInd semester\INDIA MAP\SUBDISTRICT_BOUNDARY.shp
+status: READ SUCCESSFULLY
+feature_count: 4723
+original_crs: PROJCS["LCC_WGS84",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Lambert_Conformal_Conic_2SP"],PARAMETER["latitude_of_origin",24],PARAMETER["central_meridian",80],PARAMETER["standard_parallel_1",12.472944],PARAMETER["standard_parallel_2",35.172806],PARAMETER["false_easting",4000000],PARAMETER["false_northing",4000000],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+geometry_types: {'Polygon': 4353, 'MultiPolygon': 370}
+null_geometries: 0
+empty_geometries: 0
+valid_geometries: 4703
+invalid_geometries: 20
+union_is_valid: True
+minimum_longitude: 68.17751186879357
+maximum_longitude: 97.41289651394189
+minimum_latitude: 6.752782631992987
+maximum_latitude: 37.08834177335088
+attribute_columns: District, STATE, TEHSIL, Shape_Leng, Shape_Area, geometry
+
+-----------------------------------------------------------------
+
+shapefile: Admin2_existing
+path: D:\Summer Project\Nihala Sherin K\imd_data\data\annual\shapes\States\Admin2.shp
+status: READ SUCCESSFULLY
+feature_count: 36
+original_crs: EPSG:4326
+geometry_types: {'Polygon': 26, 'MultiPolygon': 10}
+null_geometries: 0
+empty_geometries: 0
+valid_geometries: 36
+invalid_geometries: 0
+union_is_valid: True
+minimum_longitude: 68.09347709896305
+maximum_longitude: 97.41149826167937
+minimum_latitude: 6.75436793493344
+maximum_latitude: 37.07761064660468
+attribute_columns: ST_NM, geometry
+
+-----------------------------------------------------------------
+

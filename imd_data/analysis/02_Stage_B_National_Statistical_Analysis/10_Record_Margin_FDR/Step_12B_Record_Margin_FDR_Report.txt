@@ -1,0 +1,17 @@
+STEP 12B: FDR CORRECTION FOR RX1 RECORD MARGINS
+===========================================================================
+
+Method: Benjamini-Hochberg FDR correction
+Variable: RX1
+Baselines: 1901 and 1951
+Number of tests: 2
+Significance threshold: 0.05
+
+Testing-family definition is provisional and must be checked against the project methodology.
+
+variable  baseline_start  baseline_end  recent_start  recent_end  valid_cells  number_of_baseline_years  recent_record_events  permutations  random_seed  observed_weighted_record_margin  null_mean  null_standard_deviation  null_95th_percentile  null_99th_percentile  number_null_ge_observed  permutation_p_value  FDR_adjusted_p_value  significant_at_0_05 significance_level
+     rx1            1901          2024          1991        2024         4528                       124                  2348          2000            2                         1.143481   1.085543                 0.054750              1.175254              1.215899                      294             0.147426              0.294853                False    Not significant
+     rx1            1951          2024          1991        2024         4528                        74                  3548          2000            2                         1.019257   1.044823                 0.033045              1.101594              1.126843                     1542             0.771114              0.771114                False    Not significant
+
+Significant tests: 0
+Total tests: 2

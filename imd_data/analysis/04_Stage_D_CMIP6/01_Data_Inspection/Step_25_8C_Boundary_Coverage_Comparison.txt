@@ -1,0 +1,51 @@
+STEP 25.8C – BOUNDARY COVERAGE COMPARISON
+=================================================================
+
+GEOMETRY REPAIR LOG
+        shapefile  feature_count  invalid_before_repair  invalid_after_repair  empty_after_repair  combined_boundary_valid
+           Admin2             36                      0                     0                   0                     True
+   STATE_BOUNDARY             40                      1                     0                   0                     True
+DISTRICT_BOUNDARY            742                      8                     0                   0                     True
+
+BOUNDARY COMPARISON
+reference         candidate  Admin2_area_km2  candidate_area_km2  intersection_area_km2  Admin2_not_in_candidate_km2  candidate_not_in_Admin2_km2  Admin2_overlap_percent  intersection_over_union_percent
+   Admin2    STATE_BOUNDARY     3.270090e+06        3.270051e+06           3.264969e+06                  5120.774462                  5082.089598               99.843406                        99.688479
+   Admin2 DISTRICT_BOUNDARY     3.270090e+06        3.270051e+06           3.264969e+06                  5120.770637                  5082.099031               99.843406                        99.688478
+
+ADMIN2 STATE/TERRITORY NAMES
+Andaman & Nicobar
+Andhra Pradesh
+Arunachal Pradesh
+Assam
+Bihar
+Chandigarh
+Chhattisgarh
+Dadra and Nagar Haveli and Daman and Diu
+Delhi
+Goa
+Gujarat
+Haryana
+Himachal Pradesh
+Jammu & Kashmir
+Jharkhand
+Karnataka
+Kerala
+Ladakh
+Lakshadweep
+Madhya Pradesh
+Maharashtra
+Manipur
+Meghalaya
+Mizoram
+Nagaland
+Odisha
+Puducherry
+Punjab
+Rajasthan
+Sikkim
+Tamil Nadu
+Telangana
+Tripura
+Uttar Pradesh
+Uttarakhand
+West Bengal

@@ -1,0 +1,1287 @@
+NETCDF METADATA INSPECTION REPORT
+=================================
+
+Total NetCDF files: 128
+Successfully opened: 128
+Failed to open: 0
+
+Filename: 1901.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1901
+Time end: 1901
+
+---------------------------------
+
+Filename: 1902.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1902
+Time end: 1902
+
+---------------------------------
+
+Filename: 1903.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1903
+Time end: 1903
+
+---------------------------------
+
+Filename: 1904.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1904
+Time end: 1904
+
+---------------------------------
+
+Filename: 1905.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1905
+Time end: 1905
+
+---------------------------------
+
+Filename: 1906.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1906
+Time end: 1906
+
+---------------------------------
+
+Filename: 1907.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1907
+Time end: 1907
+
+---------------------------------
+
+Filename: 1908.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1908
+Time end: 1908
+
+---------------------------------
+
+Filename: 1909.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1909
+Time end: 1909
+
+---------------------------------
+
+Filename: 1910.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1910
+Time end: 1910
+
+---------------------------------
+
+Filename: 1911.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1911
+Time end: 1911
+
+---------------------------------
+
+Filename: 1912.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1912
+Time end: 1912
+
+---------------------------------
+
+Filename: 1913.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1913
+Time end: 1913
+
+---------------------------------
+
+Filename: 1914.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1914
+Time end: 1914
+
+---------------------------------
+
+Filename: 1915.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1915
+Time end: 1915
+
+---------------------------------
+
+Filename: 1916.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1916
+Time end: 1916
+
+---------------------------------
+
+Filename: 1917.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1917
+Time end: 1917
+
+---------------------------------
+
+Filename: 1918.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1918
+Time end: 1918
+
+---------------------------------
+
+Filename: 1919.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1919
+Time end: 1919
+
+---------------------------------
+
+Filename: 1920.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1920
+Time end: 1920
+
+---------------------------------
+
+Filename: 1921.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1921
+Time end: 1921
+
+---------------------------------
+
+Filename: 1922.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1922
+Time end: 1922
+
+---------------------------------
+
+Filename: 1923.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1923
+Time end: 1923
+
+---------------------------------
+
+Filename: 1924.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1924
+Time end: 1924
+
+---------------------------------
+
+Filename: 1925.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1925
+Time end: 1925
+
+---------------------------------
+
+Filename: 1926.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1926
+Time end: 1926
+
+---------------------------------
+
+Filename: 1927.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1927
+Time end: 1927
+
+---------------------------------
+
+Filename: 1928.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1928
+Time end: 1928
+
+---------------------------------
+
+Filename: 1929.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1929
+Time end: 1929
+
+---------------------------------
+
+Filename: 1930.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1930
+Time end: 1930
+
+---------------------------------
+
+Filename: 1931.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1931
+Time end: 1931
+
+---------------------------------
+
+Filename: 1932.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1932
+Time end: 1932
+
+---------------------------------
+
+Filename: 1933.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1933
+Time end: 1933
+
+---------------------------------
+
+Filename: 1934.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1934
+Time end: 1934
+
+---------------------------------
+
+Filename: 1935.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1935
+Time end: 1935
+
+---------------------------------
+
+Filename: 1936.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1936
+Time end: 1936
+
+---------------------------------
+
+Filename: 1937.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1937
+Time end: 1937
+
+---------------------------------
+
+Filename: 1938.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1938
+Time end: 1938
+
+---------------------------------
+
+Filename: 1939.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1939
+Time end: 1939
+
+---------------------------------
+
+Filename: 1940.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1940
+Time end: 1940
+
+---------------------------------
+
+Filename: 1941.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1941
+Time end: 1941
+
+---------------------------------
+
+Filename: 1942.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1942
+Time end: 1942
+
+---------------------------------
+
+Filename: 1943.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1943
+Time end: 1943
+
+---------------------------------
+
+Filename: 1944.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1944
+Time end: 1944
+
+---------------------------------
+
+Filename: 1945.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1945
+Time end: 1945
+
+---------------------------------
+
+Filename: 1946.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1946
+Time end: 1946
+
+---------------------------------
+
+Filename: 1947.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1947
+Time end: 1947
+
+---------------------------------
+
+Filename: 1948.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1948
+Time end: 1948
+
+---------------------------------
+
+Filename: 1949.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1949
+Time end: 1949
+
+---------------------------------
+
+Filename: 1950.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1950
+Time end: 1950
+
+---------------------------------
+
+Filename: 1951.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1951
+Time end: 1951
+
+---------------------------------
+
+Filename: 1952.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1952
+Time end: 1952
+
+---------------------------------
+
+Filename: 1953.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1953
+Time end: 1953
+
+---------------------------------
+
+Filename: 1954.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1954
+Time end: 1954
+
+---------------------------------
+
+Filename: 1955.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1955
+Time end: 1955
+
+---------------------------------
+
+Filename: 1956.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1956
+Time end: 1956
+
+---------------------------------
+
+Filename: 1957.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1957
+Time end: 1957
+
+---------------------------------
+
+Filename: 1958.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1958
+Time end: 1958
+
+---------------------------------
+
+Filename: 1959.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1959
+Time end: 1959
+
+---------------------------------
+
+Filename: 1960.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1960
+Time end: 1960
+
+---------------------------------
+
+Filename: 1961.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1961
+Time end: 1961
+
+---------------------------------
+
+Filename: 1962.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1962
+Time end: 1962
+
+---------------------------------
+
+Filename: 1963.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1963
+Time end: 1963
+
+---------------------------------
+
+Filename: 1964.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1964
+Time end: 1964
+
+---------------------------------
+
+Filename: 1965.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1965
+Time end: 1965
+
+---------------------------------
+
+Filename: 1966.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1966
+Time end: 1966
+
+---------------------------------
+
+Filename: 1967.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1967
+Time end: 1967
+
+---------------------------------
+
+Filename: 1968.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1968
+Time end: 1968
+
+---------------------------------
+
+Filename: 1969.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1969
+Time end: 1969
+
+---------------------------------
+
+Filename: 1970.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1970
+Time end: 1970
+
+---------------------------------
+
+Filename: 1971.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1971
+Time end: 1971
+
+---------------------------------
+
+Filename: 1972.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1972
+Time end: 1972
+
+---------------------------------
+
+Filename: 1973.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1973
+Time end: 1973
+
+---------------------------------
+
+Filename: 1974.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1974
+Time end: 1974
+
+---------------------------------
+
+Filename: 1975.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1975
+Time end: 1975
+
+---------------------------------
+
+Filename: 1976.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1976
+Time end: 1976
+
+---------------------------------
+
+Filename: 1977.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1977
+Time end: 1977
+
+---------------------------------
+
+Filename: 1978.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1978
+Time end: 1978
+
+---------------------------------
+
+Filename: 1979.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1979
+Time end: 1979
+
+---------------------------------
+
+Filename: 1980.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1980
+Time end: 1980
+
+---------------------------------
+
+Filename: 1981.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1981
+Time end: 1981
+
+---------------------------------
+
+Filename: 1982.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1982
+Time end: 1982
+
+---------------------------------
+
+Filename: 1983.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1983
+Time end: 1983
+
+---------------------------------
+
+Filename: 1984.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1984
+Time end: 1984
+
+---------------------------------
+
+Filename: 1985.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1985
+Time end: 1985
+
+---------------------------------
+
+Filename: 1986.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1986
+Time end: 1986
+
+---------------------------------
+
+Filename: 1987.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1987
+Time end: 1987
+
+---------------------------------
+
+Filename: 1988.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1988
+Time end: 1988
+
+---------------------------------
+
+Filename: 1989.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1989
+Time end: 1989
+
+---------------------------------
+
+Filename: 1990.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1990
+Time end: 1990
+
+---------------------------------
+
+Filename: 1991.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1991
+Time end: 1991
+
+---------------------------------
+
+Filename: 1992.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1992
+Time end: 1992
+
+---------------------------------
+
+Filename: 1993.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1993
+Time end: 1993
+
+---------------------------------
+
+Filename: 1994.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1994
+Time end: 1994
+
+---------------------------------
+
+Filename: 1995.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1995
+Time end: 1995
+
+---------------------------------
+
+Filename: 1996.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1996
+Time end: 1996
+
+---------------------------------
+
+Filename: 1997.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1997
+Time end: 1997
+
+---------------------------------
+
+Filename: 1998.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1998
+Time end: 1998
+
+---------------------------------
+
+Filename: 1999.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1999
+Time end: 1999
+
+---------------------------------
+
+Filename: 2000.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2000
+Time end: 2000
+
+---------------------------------
+
+Filename: 2001.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2001
+Time end: 2001
+
+---------------------------------
+
+Filename: 2002.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2002
+Time end: 2002
+
+---------------------------------
+
+Filename: 2003.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2003
+Time end: 2003
+
+---------------------------------
+
+Filename: 2004.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2004
+Time end: 2004
+
+---------------------------------
+
+Filename: 2005.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2005
+Time end: 2005
+
+---------------------------------
+
+Filename: 2006.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2006
+Time end: 2006
+
+---------------------------------
+
+Filename: 2007.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2007
+Time end: 2007
+
+---------------------------------
+
+Filename: 2008.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2008
+Time end: 2008
+
+---------------------------------
+
+Filename: 2009.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2009
+Time end: 2009
+
+---------------------------------
+
+Filename: 2010.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2010
+Time end: 2010
+
+---------------------------------
+
+Filename: 2011.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2011
+Time end: 2011
+
+---------------------------------
+
+Filename: 2012.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2012
+Time end: 2012
+
+---------------------------------
+
+Filename: 2013.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2013
+Time end: 2013
+
+---------------------------------
+
+Filename: 2014.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2014
+Time end: 2014
+
+---------------------------------
+
+Filename: 2015.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2015
+Time end: 2015
+
+---------------------------------
+
+Filename: 2016.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2016
+Time end: 2016
+
+---------------------------------
+
+Filename: 2017.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2017
+Time end: 2017
+
+---------------------------------
+
+Filename: 2018.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2018
+Time end: 2018
+
+---------------------------------
+
+Filename: 2019.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2019
+Time end: 2019
+
+---------------------------------
+
+Filename: 2020.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2020
+Time end: 2020
+
+---------------------------------
+
+Filename: 2021.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2021
+Time end: 2021
+
+---------------------------------
+
+Filename: 2022.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2022
+Time end: 2022
+
+---------------------------------
+
+Filename: 2023.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2023
+Time end: 2023
+
+---------------------------------
+
+Filename: 2024.nc
+Status: Successfully opened
+Dimensions: {'year': 1, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 2024
+Time end: 2024
+
+---------------------------------
+
+Filename: India_Rainfall_1901_2024.nc
+Status: Successfully opened
+Dimensions: {'year': 124, 'lat': 129, 'lon': 135}
+Variables: rx1, rx3, jjas_rx1, jjas_tot, ann_tot, wetdays, doy_rx1
+Coordinates: year, lat, lon
+Time start: 1901
+Time end: 2024
+
+---------------------------------
+
+Filename: India_Rainfall_Records_1901_2024.nc
+Status: Successfully opened
+Dimensions: {'year': 124, 'lat': 129, 'lon': 135}
+Variables: rx1_record, rx3_record, jjas_rx1_record
+Coordinates: year, lat, lon
+Time start: 1901
+Time end: 2024
+
+---------------------------------
+
+Filename: region_labels.nc
+Status: Successfully opened
+Dimensions: {'lat': 129, 'lon': 135}
+Variables: region_labels
+Coordinates: lat, lon
+Time start: 
+Time end: 
+
+---------------------------------
+
+Filename: roughness.nc
+Status: Successfully opened
+Dimensions: {'year': 124, 'lat': 129, 'lon': 135}
+Variables: roughness
+Coordinates: year, lat, lon
+Time start: 1901
+Time end: 2024
+
+---------------------------------
+

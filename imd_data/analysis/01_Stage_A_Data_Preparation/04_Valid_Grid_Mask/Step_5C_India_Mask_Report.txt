@@ -1,0 +1,13 @@
+STEP 5C — INDIA SPATIAL MASK REPORT
+===================================
+
+Boundary features: 40
+Boundary CRS: EPSG:4326
+Rainfall years: 124
+Latitude cells: 129
+Longitude cells: 135
+Total grid positions: 17415
+Grid centres inside India: 4651
+Complete RX1 cells inside India: 4628
+Complete positive RX1 cells inside India: 4528
+Complete positive RX1 cells outside India: 273

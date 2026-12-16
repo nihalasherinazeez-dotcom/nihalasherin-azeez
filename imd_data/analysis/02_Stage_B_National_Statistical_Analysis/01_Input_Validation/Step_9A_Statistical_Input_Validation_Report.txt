@@ -1,0 +1,24 @@
+STEP 9A: STATISTICAL INPUT VALIDATION
+=================================================================
+
+Study period: 1901–2024
+Number of years: 124
+Final India cells: 4528
+
+Variable QA/QC:
+variable  years  grid_cells  total_values  finite_values  missing_values  infinite_values  zero_values  negative_values  minimum     maximum       mean  standard_deviation
+     rx1    124        4528        561472         561472               0                0            0                0 0.106952  979.144775  86.657767           49.966276
+     rx3    124        4528        561472         561472               0                0            0                0 0.106952 2514.754150 147.400374           90.281070
+jjas_rx1    124        4528        561472         561472               0                0           24                0 0.000000  979.144775  79.964059           50.039246
+
+Regional cell counts:
+region  region_code  grid_cells  percentage
+    CI            1        1522   33.613074
+    NE            2         689   15.216431
+    NW            3        1468   32.420495
+    SP            4         849   18.750000
+
+Area weight sum before normalization: 4135.057054695471
+Normalized area weight sum: 1.0
+
+All statistical input checks passed.

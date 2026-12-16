@@ -1,0 +1,36 @@
+STEP 7A: REGIONAL LABEL INSPECTION
+======================================================================
+
+Source file:
+D:\Summer Project\Nihala Sherin K\imd_data\data\annual\Stage_B_Results\region_labels.nc
+
+Dataset dimensions:
+Frozen({'lat': 129, 'lon': 135})
+
+Regional variable attributes:
+{'standard_name': 'region', 'flag_values': array([0, 1, 2, 3]), 'flag_meanings': 'r0 r1 r2 r3'}
+
+Latitude coordinates match: True
+Longitude coordinates match: True
+
+All-grid label counts:
+      12614
+NW     1584
+CI     1570
+SP      880
+NE      767
+
+Selected India label counts:
+CI    1522
+NW    1468
+SP     849
+NE     689
+
+Missing labels inside final mask: 0
+
+Regional percentage table:
+region_label  selected_grid_cells  percentage_of_4528_cells
+          CI                 1522                 33.613074
+          NW                 1468                 32.420495
+          SP                  849                 18.750000
+          NE                  689                 15.216431

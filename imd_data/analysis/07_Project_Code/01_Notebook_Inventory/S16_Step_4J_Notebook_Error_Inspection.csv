@@ -1,0 +1,468 @@
+notebook,cell_number,issue_type,error_name,error_message,source_preview
+Untitled6.ipynb,1,Stored execution error,ImportError,"
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.11 from ""C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\python.exe""
+  * The NumPy version is: ""1.24.3""
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: DLL load failed while importing _multiarray_umath: The specified module could not be found.
+","
+# ============================================================
+# SUMMER PROJECT: INDIA DAILY RAINFALL RECORD ANALYSIS
+# STEP 1: DATA INSPECTION AND VALIDATION
+# ============================================================
+
+import sys
+import os
+from pathlib import Path
+
+import numpy as np
+import pan"
+Untitled6.ipynb,3,Stored execution error,ImportError,"
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.11 from ""C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\python.exe""
+  * The NumPy version is: ""1.24.3""
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: DLL load failed while importing _multiarray_umath: The specified module could not be found.
+","
+import sys
+import xarray as xr
+import numpy as np
+
+print(""PYTHON:"", sys.executable)
+print(""NUMPY:"", np.__version__)
+
+file_path = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual\1901.nc""
+
+ds = xr.open_dataset(file_path)
+
+print(""\n1901 NETCDF DATA INFORMATION:"")
+print(ds)
+
+print(""\nVARIABLES"
+Untitled6.ipynb,4,Stored execution error,ImportError,"
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.11 from ""C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\python.exe""
+  * The NumPy version is: ""1.24.3""
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: DLL load failed while importing _multiarray_umath: The specified module could not be found.
+","import os
+import sys
+import glob
+import numpy as np
+import pandas as pd
+import xarray as xr
+import matplotlib.pyplot as plt
+
+print(""Python:"", sys.version)
+print(""NumPy:"", np.__version__)
+print(""Pandas:"", pd.__version__)
+print(""Xarray:"", xr.__version__)
+
+data_folder = r""D:\Summer Project\Nihala Sheri"
+Untitled6.ipynb,7,Stored execution error,AttributeError,module 'numpy' has no attribute '__version__',"import numpy as np
+
+print(""NumPy version:"", np.__version__)
+print(""NumPy imported successfully!"")"
+Untitled6.ipynb,21,Stored execution error,AttributeError,'DataArray' object has no attribute 'cummax',"import os
+import xarray as xr
+import numpy as np
+
+data_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual""
+
+input_file = os.path.join(
+    data_folder,
+    ""India_Rainfall_1901_2024.nc""
+)
+
+ds = xr.open_dataset(input_file)
+
+indices = [""rx1"", ""rx3"", ""jjas_rx1""]
+
+record_results = {}
+
+for"
+Untitled9.ipynb,1,Stored execution error,NameError,name 'ds' is not defined,"
+# Calculate area weights from latitude
+
+latitudes = ds[""lat""].values
+longitudes = ds[""lon""].values
+
+area_weights = np.repeat(
+    np.cos(np.deg2rad(latitudes))[:, np.newaxis],
+    len(longitudes),
+    axis=1
+)
+
+# Keep only valid grid cells
+weights = area_weights[valid_mask]
+
+# Normalize weights so "
+Untitled9.ipynb,2,Stored execution error,NameError,name 'ds' is not defined,"
+# Calculate area weights from latitude
+
+latitudes = ds[""lat""].values
+longitudes = ds[""lon""].values
+
+area_weights = np.repeat(
+    np.cos(np.deg2rad(latitudes))[:, np.newaxis],
+    len(longitudes),
+    axis=1
+)
+
+# Keep only valid grid cells
+weights = area_weights[valid_mask]
+
+# Normalize weights so "
+Untitled9.ipynb,4,Stored execution error,FileNotFoundError,[Errno 2] No such file or directory: 'D:\\Summer Project\\Nihala Sherin K\\imd_data\\data\\annual\\Stage_B_Results\\S7_S8_National_Permutation_Results.csv',"
+import pandas as pd
+import os
+
+output_folder = r""D:\Summer Project\Nihala Sherin K\imd_data\data\annual\Stage_B_Results""
+
+results_file = os.path.join(
+    output_folder,
+    ""S7_S8_National_Permutation_Results.csv""
+)
+
+check = pd.read_csv(results_file)
+
+print(""Number of tests:"", len(check))
+print(""E"
+Untitled10.ipynb,2,Stored execution error,SyntaxError,"unexpected character after line continuation character (1970082105.py, line 1)",D:\Summer Project\Nihala Sherin K\imd_data\data\annual\India_Rainfall_1901_2024.nc
+Untitled10.ipynb,2,Possible raw file path in code cell,,Inspect this cell manually,D:\Summer Project\Nihala Sherin K\imd_data\data\annual\India_Rainfall_1901_2024.nc
+Untitled10.ipynb,3,Stored execution error,SyntaxError,"unexpected character after line continuation character (1970082105.py, line 1)",D:\Summer Project\Nihala Sherin K\imd_data\data\annual\India_Rainfall_1901_2024.nc
+Untitled10.ipynb,3,Possible raw file path in code cell,,Inspect this cell manually,D:\Summer Project\Nihala Sherin K\imd_data\data\annual\India_Rainfall_1901_2024.nc
+Untitled11.ipynb,14,Stored execution error,TypeError,No '__dict__' attribute on 'Affine' instance to cache '_astuple' property.,"# S5 - Step 14: Rasterise regional polygons
+
+import regionmask
+import xarray as xr
+import numpy as np
+
+# Convert regional polygons to grid labels
+num = regionmask.from_geopandas(
+    regions,
+    names=""region""
+).mask(
+    ds.lon,
+    ds.lat
+)
+
+# Create an empty regional label grid
+lab = xr.full_lik"
+Untitled11.ipynb,33,Stored execution error,ValueError,"unrecognized engine zarr must be one of: ['netcdf4', 'scipy', 'store']","import pandas as pd
+import xarray as xr
+import numpy as np
+import os
+import importlib.util
+
+# --------------------------------------------------
+# STEP 1: Check required cloud-access packages
+# --------------------------------------------------
+
+print(""Checking cloud-access packages..."")
+
+for packag"
+Untitled11.ipynb,41,Stored execution error,ValueError,Invalid geometries detected. Stop and inspect them before creating the India mask.,"
+import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import geopandas as gpd
+
+from shapely.geometry import Point
+from shapely.ops import unary_union
+
+# ==========================================================
+# STEP 5 — INDIA BOUNDARY AND VALID GRID MASK
+# ========================"
+Untitled11.ipynb,43,Stored execution error,SyntaxError,"unexpected character after line continuation character (101365355.py, line 1)",D:\Summer Project\Nihala Sherin K\imd_data\analysis\01_Stage_A_Data_Preparation\04_Valid_Grid_Mask\India_State_Boundary_Repaired.gpkg
+Untitled11.ipynb,43,Possible raw file path in code cell,,Inspect this cell manually,D:\Summer Project\Nihala Sherin K\imd_data\analysis\01_Stage_A_Data_Preparation\04_Valid_Grid_Mask\India_State_Boundary_Repaired.gpkg
+Untitled11.ipynb,47,Stored execution error,SyntaxError,"invalid syntax (968757320.py, line 1)",INDIA GRID MASK RESULTS
+Untitled11.ipynb,51,Stored execution error,TypeError,No '__dict__' attribute on 'Affine' instance to cache '_astuple' property.,"
+import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import rasterio
+from rasterio.transform import from_origin
+
+# --------------------------------------------------
+# 1. DEFINE PATHS
+# --------------------------------------------------
+
+base = (
+    r""D:\Summer Project\Nihala Sheri"
+Untitled11.ipynb,52,Stored execution error,TypeError,No '__dict__' attribute on 'Affine' instance to cache '_astuple' property.,"
+import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+import rasterio
+from affine import Affine
+
+# --------------------------------------------------
+# 1. PATHS
+# --------------------------------------------------
+
+base = (
+    r""D:\Summer Project\Nihala Sherin K""
+    r""\imd_data\ana"
+Untitled13.ipynb,2,Stored execution error,AttributeError,_ARRAY_API not found,"
+import xarray as xr
+import numpy as np
+
+# Open the two NetCDF files
+rain_ds = xr.open_dataset(rainfall_file)
+mask_ds = xr.open_dataset(mask_file)
+
+print(""\nRAINFALL DATASET"")
+print(""="" * 55)
+
+print(rain_ds)
+print(""\nDimensions:"", dict(rain_ds.sizes))
+print(""\nVariables:"", list(rain_ds.data_vars))
+
+"
+Untitled13.ipynb,2,Stored execution error,AttributeError,_ARRAY_API not found,"
+import xarray as xr
+import numpy as np
+
+# Open the two NetCDF files
+rain_ds = xr.open_dataset(rainfall_file)
+mask_ds = xr.open_dataset(mask_file)
+
+print(""\nRAINFALL DATASET"")
+print(""="" * 55)
+
+print(rain_ds)
+print(""\nDimensions:"", dict(rain_ds.sizes))
+print(""\nVariables:"", list(rain_ds.data_vars))
+
+"
+Untitled13.ipynb,2,Stored execution error,AttributeError,_ARRAY_API not found,"
+import xarray as xr
+import numpy as np
+
+# Open the two NetCDF files
+rain_ds = xr.open_dataset(rainfall_file)
+mask_ds = xr.open_dataset(mask_file)
+
+print(""\nRAINFALL DATASET"")
+print(""="" * 55)
+
+print(rain_ds)
+print(""\nDimensions:"", dict(rain_ds.sizes))
+print(""\nVariables:"", list(rain_ds.data_vars))
+
+"
+Untitled13.ipynb,2,Stored execution error,AttributeError,`np.unicode_` was removed in the NumPy 2.0 release. Use `np.str_` instead.,"
+import xarray as xr
+import numpy as np
+
+# Open the two NetCDF files
+rain_ds = xr.open_dataset(rainfall_file)
+mask_ds = xr.open_dataset(mask_file)
+
+print(""\nRAINFALL DATASET"")
+print(""="" * 55)
+
+print(rain_ds)
+print(""\nDimensions:"", dict(rain_ds.sizes))
+print(""\nVariables:"", list(rain_ds.data_vars))
+
+"
+Untitled13.ipynb,11,Stored execution error,FileNotFoundError,"region_labels.nc was not found at:
+D:\Summer Project\Nihala Sherin K\imd_data\data\annual\region_labels.nc","
+import os
+import numpy as np
+import xarray as xr
+import pandas as pd
+
+# ============================================================
+# STEP 7A: INSPECT EXISTING REGIONAL LABELS
+# ============================================================
+
+analysis_dir = r""D:\Summer Project\Nihala Sherin K\imd_dat"
+Untitled13.ipynb,12,Stored execution error,TypeError,"ufunc 'isfinite' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''","
+import os
+import numpy as np
+import xarray as xr
+
+# ============================================================
+# STEP 7A: LOCATE AND INSPECT REGIONAL LABEL FILE
+# ============================================================
+
+project_dir = (
+    r""D:\Summer Project\Nihala Sherin K\imd_data""
+)
+
+ana"
+Untitled13.ipynb,15,Stored execution error,ValueError,Unexpected non-finite roughness values inside selected mask,"
+import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+
+# ============================================================
+# STEP 8A: INVESTIGATE MISSING SPATIAL ROUGHNESS CELLS
+# ============================================================
+
+BASE = r""D:\Summer Project\Nihala Sherin K\imd_"
+Untitled13.ipynb,33,Stored execution error,ValueError,"Could not uniquely identify regional classification. Available candidates: ['region_code', 'valid_india_analysis_mask']. Inspect region_ds.data_vars before proceeding.","
+import os
+import numpy as np
+import pandas as pd
+import xarray as xr
+
+# ============================================================
+# STEP 14A: REGIONAL RX1 RECORD RATIO ANALYSIS
+# ============================================================
+
+PROJECT = r""D:\Summer Project\Nihala Sherin K\imd_data"""
+Untitled13.ipynb,37,Stored execution error,ModuleNotFoundError,No module named 'docx',"
+import os
+import re
+from docx import Document
+
+# ============================================================
+# READ RELEVANT METHODOLOGY FROM PROJECT HANDBOOK
+# ============================================================
+
+HANDBOOK = (
+    r""D:\Summer Project\Nihala Sherin K""
+    r""\Handbook_Recor"
+Untitled13.ipynb,48,Stored execution error,TypeError,No '__dict__' attribute on 'Affine' instance to cache '_astuple' property.,"
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import geopandas as gpd
+import matplotlib.pyplot as plt
+import rasterio
+
+from rasterio.transform import from_origin
+from shapely.geometry import box
+
+# ============================================================
+# S13 – STEP 6C: CREAT"
+Untitled13.ipynb,49,Stored execution error,ValueError,Missing observed_ratio in Step 3 file.,"
+# ================================================================
+# STAGE C – S13 STEP 6C
+# GENERATE AND VALIDATE SIX PNG MAPS + SIX GEOTIFF MAPS
+#
+# Project: Whole-India Rainfall Record Analysis
+# Variable: RX1
+# Baselines: 1901 and 1951
+# Spatial blocks: 1 degree
+# Eligible blocks: 286
+# CRS: EP"
+Untitled13.ipynb,52,Stored execution error,TypeError,No '__dict__' attribute on 'Affine' instance to cache '_astuple' property.,"
+# =====================================================================
+# STAGE C – S13 STEP 6C
+# SPATIAL RECORD-RATIO MAP GENERATION AND VALIDATION
+#
+# Project: Whole-India Rainfall Record Analysis
+# Variable: RX1
+# Baselines: 1901 and 1951
+# Spatial block size: 1 degree
+# Eligible blocks: 286
+# P"
+Untitled17.ipynb,1,Stored execution error,DataSourceError,YOUR_ADMIN2_FILE.shp: No such file or directory,"
+# ============================================================
+# STEP 25.8D – BOUNDARY DIFFERENCE INSPECTION
+# ============================================================
+
+import geopandas as gpd
+import pandas as pd
+from pathlib import Path
+import matplotlib.pyplot as plt
+
+# ----------------------"
+Untitled17.ipynb,3,Stored execution error,ModuleNotFoundError,No module named 'fiona',"
+# ============================================================
+# STEP 25.8E – DETAILED DIFFERENCE GEOMETRY INSPECTION
+# PART 1: INSPECT SAVED GEOPACKAGE
+# ============================================================
+
+import geopandas as gpd
+import fiona
+from pathlib import Path
+
+# -----------------"
+Untitled17.ipynb,21,Stored execution error,SyntaxError,"invalid character '–' (U+2013) (2952976306.py, line 2)","===========================================================================
+S14 STEP 3 – FINDING EXISTING ANALYSIS INPUTS
+===========================================================================
+
+FOLDER: D:\Summer Project\Nihala Sherin K\imd_data\analysis\01_Stage_A_Data_Preparation
+-------------"
+Untitled18.ipynb,1,Stored execution error,FileNotFoundError,[Errno 2] No such file or directory: 'D:\\Summer Project\\Nihala Sherin K\\imd_data\\analysis\\02_Stage_B_National_Statistical_Analysis\\Step_10A_Annual_Weighted_Record_Counts.csv',"from pathlib import Path
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# ============================================================
+# PRACTICAL ANALYSIS – STEP 1
+# ANNUAL WEIGHTED RECORD TREND GRAPHS
+# ============================================================
+
+project_root = Path(
+    r"""
+Untitled18.ipynb,2,Stored execution error,SyntaxError,"invalid syntax (1848173954.py, line 1)","---------------------------------------------------------------------------
+FileNotFoundError                         Traceback (most recent call last)
+Cell In[1], line 29
+     26 output_folder.mkdir(parents=True, exist_ok=True)
+     28 # Load existing results
+---> 29 df = pd.read_csv(input_file)
+  "

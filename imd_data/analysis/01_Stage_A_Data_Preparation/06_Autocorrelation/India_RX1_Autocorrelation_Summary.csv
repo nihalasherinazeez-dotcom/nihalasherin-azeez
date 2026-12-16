@@ -1,0 +1,9 @@
+metric,value
+Number of valid cells,4528.0
+Mean lag-1 autocorrelation,0.09415380656719208
+Median lag-1 autocorrelation,0.07983855158090591
+5th percentile,-0.08971182070672512
+95th percentile,0.33559090197086333
+Share of cells with r1 > 0.2,0.18065371024734983
+Minimum lag-1 autocorrelation,-0.22704598307609558
+Maximum lag-1 autocorrelation,0.6624795794487

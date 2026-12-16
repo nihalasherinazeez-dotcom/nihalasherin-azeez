@@ -1,0 +1,24 @@
+STEP 5: ALL-VARIABLE QA/QC VERIFICATION
+=================================================================
+
+Analysis period: 1901-2024
+Selected India grid cells: 4528
+Variables checked: 7
+
+variable  years  selected_cells  total_values  missing_values  infinite_values  negative_values  zero_values  cells_with_nonfinite_values  cells_with_at_least_one_zero  minimum      maximum        mean  finite_check  negative_check  range_check  QA_QC_pass
+     rx1    124            4528        561472               0                0                0            0                            0                             0 0.106952   979.144775   86.657753          True            True         True        True
+     rx3    124            4528        561472               0                0                0            0                            0                             0 0.106952  2514.754150  147.400375          True            True         True        True
+jjas_rx1    124            4528        561472               0                0                0           24                            0                            24 0.000000   979.144775   79.964073          True            True         True        True
+jjas_tot    124            4528        561472               0                0                0           24                            0                            24 0.000000 16261.017578  845.057983          True            True         True        True
+ ann_tot    124            4528        561472               0                0                0            0                            0                             0 0.106952 20754.373047 1118.156128          True            True         True        True
+ wetdays    124            4528        561472               0                0                0          186                            0                           146 0.000000   252.000000   65.719070          True            True         True        True
+ doy_rx1    124            4528        561472               0                0                0            0                            0                             0 1.000000   366.000000  214.489883          True            True         True        True
+
+Interpretation:
+- Zero values are reported but are not automatically treated as errors.
+- Missing and infinite values are checked separately.
+- Negative values are not expected for these variables.
+- doy_rx1 is checked against the range 1-366.
+- wetdays is checked against the range 0-366.
+
+OVERALL RESULT: ALL VARIABLES PASSED QA/QC.

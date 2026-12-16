@@ -1,0 +1,48 @@
+S6 – FINAL SYNTHETIC VALIDATION REPORT
+=====================================
+
+Basic record-function tests:
+Tests passed: 7 / 7
+
+Synthetic data:
+Years: 124
+Independent cells: 500
+Distribution: Gumbel
+Random seed: 42
+
+No-trend record shares:
+Year 2:   0.4980 (expected 0.5000)
+Year 10:  0.0979 (expected 0.1000)
+Year 50:  0.0197 (expected 0.0200)
+Year 124: 0.0078 (expected 0.0081)
+
+Average records per cell:
+Observed: 5.4028
+Expected: 5.4015
+
+Recent record ratio (1991–2024):
+No trend: 0.9978
+Upward trend: 1.4852
+
+Spatial correlation permutation test:
+Permutations: 1000
+Independent observed ratio: 0.9657
+Correlated observed ratio: 3.3422
+
+Independent 95% null range:
+0.8528 to 1.1475
+
+Correlated 95% null range:
+0.0000 to 4.4710
+
+Null-range width ratio:
+15.1707 times
+
+Conclusion:
+The four handbook synthetic-data checks were completed.
+The results support the record-detection implementation and
+demonstrate the importance of whole-year permutation under
+spatial dependence.
+
+Note:
+The seven basic function tests are retained in their original CSV.

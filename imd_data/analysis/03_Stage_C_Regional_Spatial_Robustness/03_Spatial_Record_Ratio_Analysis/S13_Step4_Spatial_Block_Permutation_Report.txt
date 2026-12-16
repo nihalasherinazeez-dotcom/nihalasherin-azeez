@@ -1,0 +1,17 @@
+S13 – STEP 4: SPATIAL BLOCK PERMUTATION TEST
+=================================================================
+
+Variable: RX1
+Eligible cells: 4343
+Eligible blocks: 286
+Permutations per baseline: 2000
+Random seed: 20261119
+Test: One-sided upper-tail permutation test
+P-value: (1 + exceedances) / 2001
+Permutation unit: Whole annual spatial maps
+
+ baseline_year  number_of_blocks  mean_observed_ratio  mean_null_ratio  significant_raw_p05  minimum_p  maximum_p
+          1901               286             1.614334         1.002065                   49   0.000500        1.0
+          1951               286             1.277545         0.998339                   45   0.001499        1.0
+
+FDR correction has not yet been applied.

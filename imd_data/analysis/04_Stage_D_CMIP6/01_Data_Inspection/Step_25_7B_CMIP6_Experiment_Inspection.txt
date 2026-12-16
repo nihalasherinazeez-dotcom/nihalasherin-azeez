@@ -1,0 +1,7 @@
+STEP 25.7B – CMIP6 EXPERIMENT INSPECTION
+=================================================================
+
+experiment          first_time           last_time  number_of_time_records calendar  latitude_count  longitude_count  latitude_min  latitude_max  longitude_min  longitude_max precipitation_units      standard_name
+historical 1850-01-01 12:00:00 2014-12-31 12:00:00                   60225   noleap             180              288         -89.5          89.5          0.625        359.375          kg m-2 s-1 precipitation_flux
+  hist-nat 1850-01-01 12:00:00 2020-12-31 12:00:00                   62415   noleap             180              288         -89.5          89.5          0.625        359.375          kg m-2 s-1 precipitation_flux
+ piControl 0001-01-01 12:00:00 0500-12-31 12:00:00                  182500   noleap             180              288         -89.5          89.5          0.625        359.375          kg m-2 s-1 precipitation_flux

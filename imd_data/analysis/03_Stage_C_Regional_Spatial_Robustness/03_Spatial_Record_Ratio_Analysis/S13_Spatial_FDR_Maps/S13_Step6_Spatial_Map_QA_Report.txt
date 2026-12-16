@@ -1,0 +1,22 @@
+S13 STEP 6.7 – FINAL SPATIAL MAP QA REPORT
+=================================================================
+
+Mapping variable: RX1
+FDR significance level: 0.10
+Expected spatial blocks per baseline: 286
+
+Baseline: 1901
+Map: S13_Map_RX1_Baseline_1901.png
+Dimensions: 2962 x 2910 pixels
+Format: PNG
+Spatial blocks: 286
+FDR-significant blocks: 2
+
+Baseline: 1951
+Map: S13_Map_RX1_Baseline_1951.png
+Dimensions: 2962 x 2910 pixels
+Format: PNG
+Spatial blocks: 286
+FDR-significant blocks: 0
+
+All automated QA checks passed.

@@ -1,0 +1,8 @@
+variable,years,selected_cells,total_values,missing_values,infinite_values,negative_values,zero_values,cells_with_nonfinite_values,cells_with_at_least_one_zero,minimum,maximum,mean,finite_check,negative_check,range_check,QA_QC_pass
+rx1,124,4528,561472,0,0,0,0,0,0,0.10695222020149231,979.144775390625,86.65775299072266,True,True,True,True
+rx3,124,4528,561472,0,0,0,0,0,0,0.10695222020149231,2514.754150390625,147.40037536621094,True,True,True,True
+jjas_rx1,124,4528,561472,0,0,0,24,0,24,0.0,979.144775390625,79.96407318115234,True,True,True,True
+jjas_tot,124,4528,561472,0,0,0,24,0,24,0.0,16261.017578125,845.0579833984375,True,True,True,True
+ann_tot,124,4528,561472,0,0,0,0,0,0,0.10695222020149231,20754.373046875,1118.1561279296875,True,True,True,True
+wetdays,124,4528,561472,0,0,0,186,0,146,0.0,252.0,65.71907043457031,True,True,True,True
+doy_rx1,124,4528,561472,0,0,0,0,0,0,1.0,366.0,214.48988342285156,True,True,True,True

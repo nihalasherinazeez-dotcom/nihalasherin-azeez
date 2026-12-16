@@ -1,0 +1,17 @@
+STEP 7 — AUTOCORRELATION REPORT
+================================
+
+Variable: RX1
+Period: 1901–2024
+Spatial domain: India
+Valid grid cells: 4528
+
+Method: Lag-1 autocorrelation of mean-centred annual RX1 values.
+
+Mean r1: 0.094154
+Median r1: 0.079839
+5th percentile: -0.089712
+95th percentile: 0.335591
+Share with r1 > 0.2: 0.180654
+Minimum r1: -0.227046
+Maximum r1: 0.662480

@@ -1,0 +1,22 @@
+STEP 10C: FALSE DISCOVERY RATE CORRECTION
+======================================================================
+
+Method: Benjamini-Hochberg procedure
+Significance threshold: 0.05
+Number of tests: 9
+Testing family: All 9 tests together (3 variables x 3 baselines)
+
+IMPORTANT: Testing-family definition is provisional pending confirmation against the approved project methodology.
+
+Number of significant tests: 9
+
+variable  baseline_start  baseline_end  recent_start  recent_end  valid_cells  permutations  random_seed  observed_weighted_records  null_mean  null_standard_deviation  null_95th_percentile  null_99th_percentile  number_null_ge_observed  permutation_p_value  FDR_adjusted_p_value  significant_at_0_05 significance_level         FDR_method  FDR_alpha                     FDR_testing_family
+jjas_rx1            1901          2024          1991        2024         4528          2000     20261118                   0.535822   0.317464                 0.037466              0.383884              0.407865                        0             0.000500              0.000750                 True                *** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+jjas_rx1            1921          2024          1991        2024         4528          2000     20261118                   0.610962   0.394049                 0.045468              0.471260              0.510311                        0             0.000500              0.000750                 True                *** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+jjas_rx1            1951          2024          1991        2024         4528          2000     20261118                   0.807712   0.607722                 0.052994              0.697027              0.738577                        0             0.000500              0.000750                 True                *** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+     rx1            1901          2024          1991        2024         4528          2000     20261118                   0.516484   0.317857                 0.035021              0.378670              0.405649                        0             0.000500              0.000750                 True                *** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+     rx1            1921          2024          1991        2024         4528          2000     20261118                   0.584648   0.393867                 0.040926              0.463611              0.493134                        0             0.000500              0.000750                 True                *** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+     rx1            1951          2024          1991        2024         4528          2000     20261118                   0.785267   0.607967                 0.049822              0.693674              0.728975                        1             0.001000              0.001285                 True                 ** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+     rx3            1901          2024          1991        2024         4528          2000     20261118                   0.483190   0.318442                 0.039543              0.386333              0.418117                        0             0.000500              0.000750                 True                *** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+     rx3            1921          2024          1991        2024         4528          2000     20261118                   0.543052   0.393937                 0.046930              0.475346              0.506025                        2             0.001499              0.001687                 True                 ** Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines
+     rx3            1951          2024          1991        2024         4528          2000     20261118                   0.736719   0.609075                 0.057594              0.703785              0.757568                       42             0.021489              0.021489                 True                  * Benjamini-Hochberg       0.05 All 9 tests: 3 variables x 3 baselines

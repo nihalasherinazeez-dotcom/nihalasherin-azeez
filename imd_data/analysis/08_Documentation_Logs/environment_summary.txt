@@ -1,0 +1,16 @@
+PROJECT PYTHON ENVIRONMENT SUMMARY
+==================================================
+Python executable: C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\python.exe
+Python version: 3.11.10
+
+numpy==1.26.4
+pandas==2.0.2
+xarray==2023.6.0
+scipy==1.17.1
+geopandas==1.2.0
+regionmask==0.13.0
+matplotlib: not found in pip freeze
+statsmodels: not found in pip freeze
+netCDF4: not found in pip freeze
+zarr==2.18.7
+gcsfs==2026.10.1

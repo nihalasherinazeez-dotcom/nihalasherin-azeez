@@ -1,0 +1,28 @@
+STEP 8A: ROUGHNESS MISSING-CELL INVESTIGATION
+=================================================================
+
+India mask cells: 4528
+Years: 1901 to 2024
+Grid shape: (124, 129, 135)
+
+Valid roughness cells per year:
+[4476]
+
+Missing roughness cells per year:
+[52]
+
+Same missing pattern every year: True
+Missing in at least one year: 52
+Missing in all years: 52
+Intermittently missing: 0
+
+Missing cells by region:
+region  missing_cells
+    CI             15
+    NE             10
+    NW             14
+    SP             13
+
+This investigation does not alter the original
+roughness dataset. Missing-cell causes must be
+confirmed by reviewing the roughness calculation.

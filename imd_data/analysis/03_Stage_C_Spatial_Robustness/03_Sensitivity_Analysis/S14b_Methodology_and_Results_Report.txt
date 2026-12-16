@@ -1,0 +1,82 @@
+S14b – ROUGHNESS-STABILITY SENSITIVITY ANALYSIS
+===========================================================================
+
+1. OBJECTIVE
+---------------------------------------------------------------------------
+To examine whether the upper- and lower-record results remain
+evident when analysis is restricted to grid cells with relatively
+stable spatial roughness.
+
+2. DATA AND STUDY PERIOD
+---------------------------------------------------------------------------
+Study period: 1951–2024
+Recent record-analysis period: 1991–2024
+Early roughness reference period: 1951–1980
+Recent roughness comparison period: 1991–2024
+Valid India grid cells: 4,528
+Permutation repetitions: 1,000
+Random seed: 1
+
+3. ROUGHNESS STABILITY GROUPS
+---------------------------------------------------------------------------
+All valid cells: no roughness-change restriction
+Stable <=20%: absolute relative roughness change <= 0.20
+Stable <=10%: absolute relative roughness change <= 0.10
+
+4. ANALYSIS INDICES
+---------------------------------------------------------------------------
+RX1: Annual maximum one-day rainfall
+RX3: Annual maximum three-day rainfall
+Monsoon_RX1: Monsoon-season maximum one-day rainfall
+
+5. PERMUTATION METHOD
+---------------------------------------------------------------------------
+Whole annual spatial maps were shuffled to construct the null
+distributions. Upper- and lower-record ratios were evaluated
+separately. Each group contains 1,000 permutation values.
+The reported p-values use the permutation exceedance count
+with the plus-one correction.
+
+6. COMPLETE NUMERICAL RESULTS
+---------------------------------------------------------------------------
+      index                  group  number_of_cells  upper_observed_ratio  upper_null_mean  upper_95_lower  upper_95_upper  upper_exceedances  upper_p_value  lower_observed_ratio  lower_null_mean  lower_95_lower  lower_95_upper  lower_exceedances  lower_p_value
+        RX1        All valid cells             4528              1.288423         0.999737        0.855902        1.180157                  0       0.000999              1.218094         0.994593        0.823564        1.169429                  4       0.004995
+        RX1 Roughness stable <=20%             2577              1.313557         0.999789        0.834748        1.183680                  0       0.000999              1.145234         0.993948        0.824339        1.174935                 57       0.057942
+        RX1 Roughness stable <=10%             1385              1.365050         1.001303        0.823859        1.210982                  0       0.000999              1.140994         0.993578        0.817341        1.182793                 70       0.070929
+        RX3        All valid cells             4528              1.208768         1.000146        0.822531        1.207068                 23       0.023976              1.375953         0.995281        0.786658        1.220336                  0       0.000999
+        RX3 Roughness stable <=20%             2577              1.221358         0.999961        0.811481        1.233810                 30       0.030969              1.347484         0.995097        0.778682        1.224996                  2       0.002997
+        RX3 Roughness stable <=10%             1385              1.287480         1.000364        0.795465        1.248236                 11       0.011988              1.355048         0.994696        0.775995        1.228494                  3       0.003996
+Monsoon_RX1        All valid cells             4528              1.325250         1.001223        0.843607        1.182461                  0       0.000999              1.089284         0.993358        0.805048        1.179521                161       0.161838
+Monsoon_RX1 Roughness stable <=20%             2577              1.357271         1.001209        0.820374        1.204568                  0       0.000999              1.069178         0.993701        0.795885        1.185913                223       0.223776
+Monsoon_RX1 Roughness stable <=10%             1385              1.391744         1.002327        0.808628        1.214437                  0       0.000999              1.056738         0.992458        0.790290        1.202174                267       0.267732
+
+7. INPUT QUALITY
+---------------------------------------------------------------------------
+      index  total_valid_india_cells  complete_cells_1951_2024  excluded_incomplete_cells
+        RX1                     4528                      4528                          0
+        RX3                     4528                      4528                          0
+Monsoon_RX1                     4528                      4528                          0
+
+8. INTERPRETATION AND LIMITATIONS
+---------------------------------------------------------------------------
+The results show whether record ratios are unusual relative to
+their permutation null distributions within each cell group.
+The upper-record ratios remain above one across the tested
+indices and roughness groups. The strength of lower-record
+evidence differs by index and stability group.
+
+These are separate permutation tests. They are not formal tests
+of differences between the roughness groups. Spatial roughness
+is a proxy and does not directly measure the number of gauges.
+Therefore, these results alone do not prove that gauge-network
+changes caused the observed patterns, nor do they establish
+climate-change attribution.
+
+9. OUTPUT FILES
+---------------------------------------------------------------------------
+S14b_Roughness_Stability_Complete_Summary.csv
+S14b_Input_Quality_Summary.csv
+S14b_Upper_Lower_Null_Distributions.npz
+S14b_Methodology_and_Results_Report.txt
+
+END OF REPORT

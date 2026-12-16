@@ -1,0 +1,16 @@
+STEP 11B: FOSTER-STUART FDR CORRECTION
+======================================================================
+
+Variable: RX1
+Method: Benjamini-Hochberg
+Alpha: 0.05
+Number of tests: 2
+Testing family: Two Foster-Stuart baseline tests
+
+IMPORTANT: The testing-family definition is provisional pending confirmation against the approved project methodology.
+
+Significant tests: 1 out of 2
+
+variable  baseline_start  baseline_end  valid_cells  number_of_years  permutations  random_seed  observed_weighted_upper_records  observed_weighted_lower_records  observed_foster_stuart_d  null_mean_d  null_standard_deviation_d  null_minimum_d  null_maximum_d  null_95th_percentile_d  null_99th_percentile_d  number_null_ge_observed  permutation_p_value  FDR_adjusted_p_value  significant_at_0_05         FDR_method  FDR_alpha                   FDR_testing_family significance_level
+     rx1            1901          2024         4528              124          2000            1                         6.272442                         5.584457                  0.687985    -0.003040                   0.327340       -1.050020        1.244273                0.524814                0.813327                       40             0.020490              0.040980                 True Benjamini-Hochberg       0.05 Two Foster-Stuart RX1 baseline tests                  *
+     rx1            1951          2024         4528               74          2000            1                         5.523914                         5.024417                  0.499497     0.003185                   0.301422       -0.815187        0.996622                0.506094                0.696978                      105             0.052974              0.052974                False Benjamini-Hochberg       0.05 Two Foster-Stuart RX1 baseline tests    Not significant

@@ -1,0 +1,8 @@
+PROJECT SETUP LOG
+=================
+Date: 2026-11-17 17:12:04.173214
+
+Analysis directory: D:\Summer Project\Nihala Sherin K\imd_data\analysis
+Rainfall source: D:\Summer Project\Nihala Sherin K\imd_data\data\annual
+India shapefile: C:\secons_semester\IInd semester\INDIA MAP\STATE_BOUNDARY.shp
+Total source files: 159

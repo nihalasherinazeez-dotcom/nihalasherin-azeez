@@ -1,0 +1,17 @@
+STEP 4 — SPATIAL AND TEMPORAL DIAGNOSTICS
+=========================================
+
+Total grid cells: 17415
+Complete RX1 cells: 4964
+Complete positive RX1 cells: 4801
+Identical missing pattern across years: True
+
+Variable missing-pattern comparison:
+variable  same_missing_pattern_as_rx1
+     rx1                         True
+     rx3                         True
+jjas_rx1                         True
+jjas_tot                         True
+ ann_tot                         True
+ wetdays                         True
+ doy_rx1                         True

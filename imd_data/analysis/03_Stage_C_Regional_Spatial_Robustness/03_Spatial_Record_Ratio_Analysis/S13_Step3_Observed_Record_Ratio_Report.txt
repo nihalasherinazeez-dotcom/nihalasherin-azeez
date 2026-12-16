@@ -1,0 +1,22 @@
+S13 – STEP 3: OBSERVED SPATIAL RECORD RATIOS
+=================================================================
+
+Rainfall variable: RX1
+Study period: 1901–2024
+Recent period: 1991–2024
+Eligible spatial blocks: 286
+Eligible grid cells: 4343
+Area weighting: cosine(latitude)
+Record definition: strict new maximum
+
+BASELINE SUMMARY
+--------------------------------------------------
+ baseline_year  number_of_blocks  mean_ratio  median_ratio  minimum_ratio  maximum_ratio  standard_deviation
+          1901               286    1.614334      1.371158            0.0       9.213615            1.303352
+          1951               286    1.277545      1.129298            0.0       4.821681            0.800236
+
+BLOCK-LEVEL RESULTS
+--------------------------------------------------
+Number of block-baseline results: 572
+
+No permutation p-values or FDR values were calculated in this step.

@@ -1,0 +1,17 @@
+STEP 25.8A – INDIA BOUNDARY INSPECTION
+=======================================================
+
+shapefile: D:\Summer Project\Nihala Sherin K\imd_data\data\annual\shapes\States\Admin2.shp
+feature_count: 36
+original_crs: EPSG:4326
+analysis_crs: EPSG:4326
+geometry_types: Polygon, MultiPolygon
+null_geometries: 0
+valid_geometries: 36
+invalid_geometries: 0
+empty_geometries: 0
+india_min_longitude: 68.09347709896305
+india_max_longitude: 97.41149826167937
+india_min_latitude: 6.75436793493344
+india_max_latitude: 37.07761064660468
+boundary_union_created: True

@@ -1,0 +1,23 @@
+STEP 9C: ACTUAL RAINFALL RECORD VALIDATION
+======================================================================
+
+Study period: 1901-2024
+Recent period: 1991-2024
+Valid India grid cells: 4528
+Variables: RX1, RX3, JJAS RX1
+Record definition: strict upper records
+Tied values are not new records.
+
+variable  baseline_start  baseline_end  recent_start  recent_end  valid_cells  baseline_years  recent_years  total_recent_records  cells_with_recent_records  mean_recent_records_per_cell  maximum_recent_records_per_cell
+     rx1            1901          2024          1991        2024         4528             124            34                  2348                       1797                      0.518551                                6
+     rx1            1921          2024          1991        2024         4528             104            34                  2653                       1985                      0.585910                                6
+     rx1            1951          2024          1991        2024         4528              74            34                  3548                       2412                      0.783569                                7
+     rx3            1901          2024          1991        2024         4528             124            34                  2188                       1699                      0.483216                                6
+     rx3            1921          2024          1991        2024         4528             104            34                  2456                       1879                      0.542403                                6
+     rx3            1951          2024          1991        2024         4528              74            34                  3320                       2332                      0.733216                                6
+jjas_rx1            1901          2024          1991        2024         4528             124            34                  2438                       1820                      0.538428                                6
+jjas_rx1            1921          2024          1991        2024         4528             104            34                  2774                       2015                      0.612633                                6
+jjas_rx1            1951          2024          1991        2024         4528              74            34                  3656                       2461                      0.807420                                6
+
+Per-cell output: D:\Summer Project\Nihala Sherin K\imd_data\analysis\02_Stage_B_National_Statistical_Analysis\03_Actual_Record_Function_Validation\Step_9C_Per_Cell_Recent_Record_Counts.csv
+Annual output: D:\Summer Project\Nihala Sherin K\imd_data\analysis\02_Stage_B_National_Statistical_Analysis\03_Actual_Record_Function_Validation\Step_9C_Annual_National_Record_Counts.csv

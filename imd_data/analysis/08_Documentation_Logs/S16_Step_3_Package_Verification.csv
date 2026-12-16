@@ -1,0 +1,12 @@
+package,version,status
+numpy,1.26.4,AVAILABLE
+pandas,2.0.2,AVAILABLE
+xarray,2023.6.0,AVAILABLE
+scipy,1.9.3,AVAILABLE
+geopandas,1.2.0,AVAILABLE
+regionmask,0.13.0,AVAILABLE
+matplotlib,3.6.3,AVAILABLE
+statsmodels,0.14.0,AVAILABLE
+netCDF4,1.6.4,AVAILABLE
+zarr,2.18.7,AVAILABLE
+gcsfs,2026.10.1,AVAILABLE

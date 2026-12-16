@@ -1,0 +1,31 @@
+Reading Pangeo CMIP6 catalogue for GFDL-ESM4 r1i1p1f1
+Traceback (most recent call last):
+  File "D:\Summer Project\Nihala Sherin K\imd_data\analysis\04_Stage_D_CMIP6\02_Model_Results\s15_cmip6_compat.py", line 158, in <module>
+    main()
+  File "D:\Summer Project\Nihala Sherin K\imd_data\analysis\04_Stage_D_CMIP6\02_Model_Results\s15_cmip6_compat.py", line 81, in main
+    catalog = pd.read_csv(CATALOG_URL)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\site-packages\pandas\io\parsers\readers.py", line 912, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\site-packages\pandas\io\parsers\readers.py", line 577, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\site-packages\pandas\io\parsers\readers.py", line 1407, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\site-packages\pandas\io\parsers\readers.py", line 1661, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\site-packages\pandas\io\common.py", line 716, in get_handle
+    ioargs = _get_filepath_or_buffer(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\site-packages\pandas\io\common.py", line 373, in _get_filepath_or_buffer
+    reader = BytesIO(req.read())
+                     ^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\http\client.py", line 489, in read
+    s = self._safe_read(self.length)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIHALA\AppData\Local\ESRI\conda\envsrecords\Lib\http\client.py", line 640, in _safe_read
+    raise IncompleteRead(data, amt-len(data))
+http.client.IncompleteRead: IncompleteRead(66074305 bytes read, 14677216 more expected)

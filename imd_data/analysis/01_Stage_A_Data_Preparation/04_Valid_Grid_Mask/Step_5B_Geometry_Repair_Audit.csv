@@ -1,0 +1,2 @@
+feature_index,state,old_geometry_type,new_geometry_type,old_area,new_area,area_change_percent,validity_before,validity_after
+3,ASSAM,Polygon,Polygon,75549555208.52858,75549555208.52893,4.645323820488647e-13,Ring Self-intersection[5310055.3111 4167338.8174],Valid Geometry

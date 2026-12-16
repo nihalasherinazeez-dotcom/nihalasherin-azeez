@@ -1,0 +1,30 @@
+STEP 15A: RX1 1-DEGREE SPATIAL BLOCK ANALYSIS
+HANDBOOK S13
+===========================================================================
+
+Variable: RX1
+Study period: 1901-2024
+Recent period: 1991-2024
+Baselines: 1901 and 1951
+Final India valid cells: 4528
+Block size: 1 degree x 1 degree
+Maximum cells per block: 16
+Minimum cells per tested block: 8
+Permutations: 2000
+Random seed: 5
+FDR method: Benjamini-Hochberg
+FDR alpha: 0.10
+
+Block record ratio = observed block record count / (valid cells in block x expected records per cell).
+
+Permutation design: whole annual spatial maps are shuffled together.
+
+Only blocks containing at least 8 valid cells are included in FDR correction.
+
+FINAL SUMMARY
+ baseline_start recent_period  blocks_tested  fdr_significant_blocks  blocks_ratio_above_one  proportion_ratio_above_one  mean_block_ratio  fdr_alpha  permutations
+           1901     1991-2024            286                       3                     177                    0.618881          1.614316        0.1          2000
+           1951     1991-2024            286                       0                     174                    0.608392          1.277533        0.1          2000
+
+OUTPUT DIRECTORY:
+D:\Summer Project\Nihala Sherin K\imd_data\analysis\03_Stage_C_Regional_Spatial_Robustness\03_Spatial_1Degree_FDR_Maps

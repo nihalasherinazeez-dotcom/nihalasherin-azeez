@@ -1,0 +1,13 @@
+test,observed,expected,result
+No-trend record share,1.0,0.5,Passed
+No-trend record share,0.09795,0.1,Passed
+No-trend record share,0.01965,0.02,Passed
+No-trend record share,0.00785,0.008064516129032258,Passed
+Average records per cell,5.4028,5.401524068904634,Passed
+Recent record ratio – no trend,0.997794455521002,1.0,Passed
+Recent record ratio – upward trend,1.4851696263324388,1.47,Passed
+Independent field – null lower limit,0.8527889769103301,,Recorded
+Independent field – null upper limit,1.1475028145190471,,Recorded
+Correlated field – null lower limit,0.0,,Recorded
+Correlated field – null upper limit,4.471028384275647,,Recorded
+Correlated to independent null width,15.17074468085106,,Demonstrated

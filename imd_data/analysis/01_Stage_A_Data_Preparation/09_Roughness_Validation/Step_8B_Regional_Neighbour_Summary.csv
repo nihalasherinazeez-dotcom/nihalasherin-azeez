@@ -1,0 +1,5 @@
+region,missing_cells,mean_neighbours,zero_neighbour_cells
+CI,15,1.9333333333333333,0
+NE,10,1.8,0
+NW,14,1.7142857142857142,0
+SP,13,2.0,0

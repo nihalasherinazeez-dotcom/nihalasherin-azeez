@@ -1,0 +1,3 @@
+baseline_start,number_of_regional_tests,fdr_alpha,significant_region_count,significant_regions,non_significant_regions
+1901,4,0.1,4,"CI, NE, NW, SP",
+1951,4,0.1,2,"CI, SP","NE, NW"

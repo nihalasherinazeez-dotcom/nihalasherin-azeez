@@ -1,0 +1,21 @@
+STEP 8B: MISSING-CELL NEIGHBOUR INVESTIGATION
+=================================================================
+
+Missing cells examined: 52
+Cells with zero India neighbours: 0
+Cells with one or more India neighbours: 52
+
+Neighbour count distribution:
+ number_of_valid_India_neighbours  missing_cell_count
+                                1                   7
+                                2                  45
+
+Regional summary:
+region  missing_cells  mean_neighbours  zero_neighbour_cells
+    CI             15         1.933333                     0
+    NE             10         1.800000                     0
+    NW             14         1.714286                     0
+    SP             13         2.000000                     0
+
+This step is diagnostic only. It does not modify
+the rainfall mask or roughness dataset.

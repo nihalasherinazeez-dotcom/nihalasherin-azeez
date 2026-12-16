@@ -1,0 +1,3 @@
+baseline_year,block_id,block_latitude,block_longitude,number_of_cells,observed_ratio,null_mean,null_standard_deviation,null_95th_percentile,null_99th_percentile,exceedances,permutation_p_value,fdr_q_value,fdr_significant
+1901,LAT25_LON090,25,90,11,5.416468492936409,0.9672041,1.1416702,3.419736385345459,4.2755632400512695,0,0.0004997501249375,0.0714642678660625,True
+1901,LAT34_LON078,34,78,16,9.213614814816696,1.0448365,1.766138,3.920233011245728,6.273631572723387,0,0.0004997501249375,0.0714642678660625,True

@@ -1,0 +1,5 @@
+region,missing_cells,complete_positive_rx1,both_horizontal,both_vertical,both_axes
+CI,15,15,8,12,7
+NE,10,10,7,3,2
+NW,14,14,6,9,4
+SP,13,13,11,12,10
