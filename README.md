@@ -93,3 +93,39 @@ The project source code, documentation, and selected research outputs are archiv
 **DOI:** https://doi.org/10.5281/zenodo.25297358
 
 Please cite this archived project using its DOI.
+
+## Code Organization and Execution Guidance
+
+### Original notebook backups
+
+The following notebooks are preserved as research-development records:
+
+| Notebook | Identified purpose |
+|---|---|
+| Untitled6.ipynb | IMD data inspection and validation |
+| Untitled9.ipynb | Area-weight calculation and data loading |
+| Untitled10.ipynb | S7/S8 permutation result inspection |
+| Untitled11.ipynb | Regional-label and package checks |
+| Untitled13.ipynb | Stage A data and quality-control checks |
+| Untitled17.ipynb | India boundary and geometry inspection |
+| Untitled18.ipynb | Stage B annual weighted record-trend plots |
+
+### Reference scripts
+
+The `02_Reference_Code_Archive` directory contains scripts for data loading, rainfall indices, quality control, regional analysis, national record tests, spatial analysis, sensitivity analysis and CMIP6 comparison.
+
+The Stage D S15 analysis script is:
+`imd_data/analysis/04_Stage_D_CMIP6/02_Model_Results/s15_cmip6_compat.py`
+
+### Execution guidance
+
+These files are archived research code, not a verified end-to-end software pipeline. Their original file paths and intermediate input requirements may need adjustment for another computer.
+
+For independent reproduction:
+1. Obtain the original IMD and CMIP6 input datasets from their providers.
+2. Set up the Python environment using the supplied requirements and environment records.
+3. Inspect the relevant scripts and notebooks for their required input files and output paths.
+4. Reproduce the stages using the documented research methods.
+5. Compare regenerated outputs with the archived results.
+
+A complete clean-environment, sequential reproduction test has not yet been completed.
