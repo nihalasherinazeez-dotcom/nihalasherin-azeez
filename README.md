@@ -80,10 +80,11 @@ are therefore not supported.
 
 ## Repository Status
 
-This repository contains analysis code, archived notebooks, documentation
-and derived results. A complete clean-environment reproduction test and
-public release have not yet been confirmed.
+The public GitHub release (v1.0.0) and Zenodo archive are published.
 
+This repository contains analysis code, archived notebooks, documentation and selected derived results.
+
+A complete clean-environment reproduction test and independent sequential reproduction have not yet been completed.
 ## Research Archive and DOI
 
 The project source code, documentation, and selected research outputs are archived on Zenodo.
