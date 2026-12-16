@@ -83,3 +83,12 @@ are therefore not supported.
 This repository contains analysis code, archived notebooks, documentation
 and derived results. A complete clean-environment reproduction test and
 public release have not yet been confirmed.
+
+## Research Archive and DOI
+
+The project source code, documentation, and selected research outputs are archived on Zenodo.
+
+**Version:** 1.0.0  
+**DOI:** https://doi.org/10.5281/zenodo.25297358
+
+Please cite this archived project using its DOI.
