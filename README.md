@@ -89,10 +89,13 @@ A complete clean-environment reproduction test and independent sequential reprod
 
 The project source code, documentation, and selected research outputs are archived on Zenodo.
 
-**Version:** 1.0.0  
-**DOI:** https://doi.org/10.5281/zenodo.25297358
+**Latest version:** 1.0.1
 
-Please cite this archived project using its DOI.
+**Version-specific DOI (v1.0.1):** https://doi.org/10.5281/zenodo.25300456
+
+**Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25297358
+
+Please cite the Concept DOI when referring to the project as a whole.
 
 ## Code Organization and Execution Guidance
 
